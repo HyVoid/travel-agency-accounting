@@ -26,7 +26,7 @@ This **plug-and-play B2B Travel Agency Accounting Excel Template (`.xlsx`)** and
 > - 👀 **[Preview the Sheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/1mw_ZDLTIghSTBlDHtM6BWmzYjaBq_Xpt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)** — *Inspect the 8-tab layout and dashboard visuals first.* *(Note: Google Sheets preview displays `#NAME?` warnings on modern Excel Dynamic Array formulas—download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
 > - 💬 **[Welcome Early Feedback — Suggest Features or Report Edge Cases](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml)** — *Tell us what daily agency workflow you want simplified next so we can build it into upcoming updates.*
 
-*Pre-loaded with a realistic sample DMC dataset (**RT Vacations Balkan**) so you can see live dashboards working out of the box—then clear the sample rows in 60 seconds and use it for any destination or currency worldwide (`EUR`, `USD`, `GBP`, `AUD`, `CAD`, `BAM`, etc.).*
+*Pre-loaded with a realistic sample DMC dataset (**Theseus vacation workshop**) so you can see live dashboards working out of the box—then clear the sample rows in 60 seconds and use it for any destination or currency worldwide (`EUR`, `USD`, `GBP`, `AUD`, `CAD`, `BAM`, etc.).*
 
 ---
 
@@ -374,7 +374,7 @@ Not at all. If you can type dates, enter invoice amounts, and pick items from a 
 <details>
 <summary><strong>Can I use this for a travel agency anywhere in the world with my own currency?</strong></summary>
 <br>
-Yes! The pre-loaded <em>RT Vacations Balkan</em> demo data (<code>EUR</code>, <code>BAM</code>, <code>USD</code>) is purely there so you can explore a populated dashboard immediately. Simply swap your currency codes and FX rates in <code>01_Setup_Lists</code> to <code>USD</code>, <code>GBP</code>, <code>CAD</code>, <code>AUD</code>, <code>THB</code>, <code>MAD</code>, or any currency worldwide, clear the demo rows, and start entering your trips.
+Yes! The pre-loaded <em>Theseus vacation workshop</em> demo data (<code>EUR</code>, <code>BAM</code>, <code>USD</code>) is purely there so you can explore a populated dashboard immediately. Simply swap your currency codes and FX rates in <code>01_Setup_Lists</code> to <code>USD</code>, <code>GBP</code>, <code>CAD</code>, <code>AUD</code>, <code>THB</code>, <code>MAD</code>, or any currency worldwide, clear the demo rows, and start entering your trips.
 </details>
 
 <details>
