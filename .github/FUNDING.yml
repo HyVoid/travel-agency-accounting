@@ -1,0 +1,5 @@
+# Displays the "Sponsor" button at the top of the repository.
+# Routes early supporters directly to the Free / Pay What You Want page and full SMB toolkit storefront.
+custom:
+- 'https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=sponsor_button&utm_campaign=pwyw_tip&utm_content=travel-agency-accounting-excel-template'
+- 'https://theseusworkshop.com/?utm_source=github&utm_medium=sponsor_button&utm_campaign=storefront_discovery&utm_content=travel-agency-accounting-excel-template'
