@@ -1,7 +1,7 @@
-name: 🐛 Bug Report (Early-Access Formula or Layout Issue)
-description: Report a reproducible formula error, calculation mismatch, or display issue in Early-Access v1.0 or the browser calculator so we can fix it in the next update.
+name: "🐛 Bug Report (Early-Access Formula or Layout Issue)"
+description: "Report a reproducible formula error, calculation mismatch, or display issue in Early-Access v1.0 of the B2B Travel Agency Accounting & Tour Operator Profit Calculator or the browser calculator, so we can fix it in the next update."
 title: "[Bug]: "
-labels: ["bug", "early-access-feedback"]
+labels: ["bug", "early-access-feedback", "triage"]
 body:
   - type: markdown
     attributes:
@@ -9,46 +9,115 @@ body:
         ### ⚠️ Privacy Reminder Before Posting
         Please **never** attach real client names, supplier invoices, bank statements, or confidential booking files. Synthetic sample rows and redacted screenshots are all we need to reproduce and fix the issue quickly!
 
+        Thank you for helping improve the tool. Please report **one issue per submission** and use fabricated or fully de-identified examples only.
+
   - type: dropdown
     id: platform
     attributes:
-      label: Which tool & spreadsheet version are you using?
-      description: The offline .xlsx workbook requires Microsoft 365, Excel 2021+, Excel 2024, or Excel for the Web (no macros).
+      label: "Which tool & spreadsheet version are you using?"
+      description: "The offline .xlsx workbook requires Microsoft 365, Excel 2021+, Excel 2024, or Excel for the Web (no macros)."
       options:
-        - Microsoft 365 (Windows)
-        - Microsoft 365 (Mac)
-        - Microsoft Excel 2021 / 2024 Desktop
-        - Microsoft Excel for the Web
-        - Free Browser Calculator (GitHub Pages)
-        - Google Sheets / Apple Numbers / Excel 2019 or older (Unsupported for .xlsx)
+        - "Microsoft 365 (Windows)"
+        - "Microsoft 365 (Mac)"
+        - "Microsoft Excel 2021 / 2024 Desktop"
+        - "Microsoft Excel for the Web"
+        - "Free Browser Calculator (GitHub Pages)"
+        - "Google Sheets / Apple Numbers / Excel 2019 or older (Unsupported for .xlsx)"
+        - "Other / not sure"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem_area
+    attributes:
+      label: "Which business workflow is affected?"
+      options:
+        - "Booking / tour costing"
+        - "PAX margin / package costing"
+        - "B2B customer AR / aging"
+        - "Supplier AP / settlement"
+        - "FX / multi-currency conversion"
+        - "Monthly P&L / cash flow"
+        - "Data import / reconciliation"
+        - "Other"
     validations:
       required: true
 
   - type: dropdown
     id: worksheet
     attributes:
-      label: Affected Worksheet / Module
+      label: "Affected worksheet / module"
       options:
-        - 01_Setup_Lists
-        - 02_Booking_Register
-        - 03_Sales_Invoices
-        - 04_Supplier_Bills
-        - 05_Payment_Register
-        - 06_Operating_Expenses
-        - 07_Calculation_Engine
-        - 08_Financial_Dashboard
-        - Browser Calculator (Web Demo)
+        - "01_Setup_Lists"
+        - "02_Booking_Register"
+        - "03_Sales_Invoices"
+        - "04_Supplier_Bills"
+        - "05_Payment_Register"
+        - "06_Operating_Expenses"
+        - "07_Calculation_Engine"
+        - "08_Financial_Dashboard"
+        - "Browser Calculator (Web Demo)"
+        - "Other / not sure"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Workbook or demo version"
+      description: "If unknown, write Not sure. Include the workbook build date or Excel version if relevant."
+      placeholder: "e.g. downloaded 2026-11-22; Excel 365; browser demo v1.0"
     validations:
       required: true
 
   - type: textarea
-    id: steps
+    id: summary
     attributes:
-      label: What happened & how to reproduce?
-      description: Share the exact error message (e.g., #SPILL!, #NAME?, wrong margin %) and synthetic sample numbers that reproduce it.
+      label: "What happened?"
+      description: "Describe the problem and the task you were trying to complete."
+      placeholder: "I used fabricated sample data and noticed..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: "Expected result vs. actual result"
+      description: "Include the exact error text (e.g. #SPILL!, #NAME?, wrong margin %) and the affected sheet / output field. Do not include confidential values."
+      placeholder: |
+        Expected:
+        Actual:
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the minimum steps using synthetic or de-identified data. Include the exact error message and sample numbers where possible."
       placeholder: |
         1. Entered a booking in 02_Booking_Register...
         2. Logged a partial receipt in 05_Payment_Register...
         3. Expected balance: €4,000, Actual displayed: ...
     validations:
       required: true
+
+  - type: textarea
+    id: safe_example
+    attributes:
+      label: "Safe sample data (optional)"
+      description: "Share column names and fabricated sample rows only. Never paste raw exports or identifiable records."
+      placeholder: |
+        Column names:
+        Fabricated example rows:
+        Approximate row count:
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "Privacy confirmation"
+      options:
+        - label: "I confirm this report contains no personal data, credentials, confidential records, or unredacted business documents."
+          required: true
