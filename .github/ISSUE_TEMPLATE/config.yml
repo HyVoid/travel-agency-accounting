@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "Questions & Usage Help"
-    url: "https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions"
-    about: "Ask how to use the workbook, interpret an output, or apply the workflow."
-  - name: "Ideas & Workflow Suggestions"
-    url: "https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas"
-    about: "Discuss improvements, feature ideas, or broader use cases."
-  - name: "Product Updates"
-    url: "https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates"
-    about: "Follow product announcements and release notes."
+  - name: 📥 Download Early-Access v1.0 (.xlsx) — Free / Pay What You Want
+    url: https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=issue_chooser&utm_campaign=lead_magnet&utm_content=travel-agency-accounting-excel-template
+    about: Enter $0 to test-drive the early-access Excel workbook today (planned $59 one-time full SMB edition—no bloated ERP fees).
+  - name: 💬 Ask a Setup or Usage Question (Community Q&A)
+    url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions
+    about: Need help with currencies, partial deposits, or Excel setup? Ask in our central Q&A hub.
+  - name: 🧰 Browse More Cost-Friendly SMB Excel Toolkits
+    url: https://theseusworkshop.com/?utm_source=github&utm_medium=issue_chooser&utm_campaign=storefront_discovery&utm_content=travel-agency-accounting-excel-template
+    about: Explore simple, plug-and-play Excel templates for cash flow, job costing, pricing, and multi-currency finance.
