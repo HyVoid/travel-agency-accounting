@@ -1,12 +1,12 @@
 /**
  * LocalStorage & Backup/Restore Utilities
- * RT Vacations Balkan
+ * Theseus Vacations workshop
  */
 
 import { getInitialData } from '../data/initialData';
 import { AppState } from '../types';
 
-const STORAGE_KEY = 'rt_vacations_balkan_data_v2_fy2027';
+const STORAGE_KEY = 'theseus_vacations_workshop_data_v2_fy2027';
 
 export function loadStateFromStorage(): AppState {
   const initial = getInitialData();
@@ -94,7 +94,7 @@ export function exportBackupJSON(state: AppState): void {
   downloadAnchor.setAttribute('href', dataStr);
   downloadAnchor.setAttribute(
     'download',
-    `rt_vacations_balkan_backup_${dateStr}.json`
+    `theseus_vacations_workshop_backup_${dateStr}.json`
   );
   document.body.appendChild(downloadAnchor);
   downloadAnchor.click();
@@ -118,7 +118,7 @@ export function importBackupJSON(
       saveStateToStorage(parsed);
       onSuccess(parsed);
     } catch {
-      onError('Failed to parse backup JSON file. Please ensure it is a valid RT Vacations backup.');
+      onError('Failed to parse backup JSON file. Please ensure it is a valid Theseus Vacations workshop backup.');
     }
   };
   reader.onerror = () => {

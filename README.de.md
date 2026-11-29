@@ -1,10 +1,10 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# B2B Travel Agency Accounting Excel Template (.xlsx) & Tour Operator Profit Calculator — Finanz-Abwicklungstracker für DMCs | RT Vacations Balkan
+# B2B Travel Agency Accounting Excel Template (.xlsx) & Tour Operator Profit Calculator — Finanz-Abwicklungstracker für DMCs | Theseus Vacations workshop
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/cb659a58-4e78-464d-bcee-5b144d34575d" />
 
 
-**B2B Travel Agency Accounting Excel Template (`.xlsx`)** und **kostenloser webbasierter Tour-Operator-Gewinnrechner**, maßgeschneidert für **Destination Management Companies (DMCs)**, **eingehende Tour-Operatoren** und **Großhandels-Reiseagenturen**. **RT Vacations Balkan** automatisiert **Job Costing pro Buchung**, **Bruttomargenanalyse pro PAX**, **Altersstruktur der Kundenforderungen (AR)**, **Abstimmung der Verbindlichkeiten gegenüber lokalen Lieferanten (AP)**, **multiwährungige FX-Abrechnung (`EUR`, `BAM`, `USD`)** und **monatliche GuV- sowie operative Cashflow-Berichterstattung der Reiseagentur** innerhalb einer einzigen vernetzten **Finanzabwicklungs-Tabellenvorlage für Reiseunternehmen**—ohne schwere Reise-ERP-Software zu installieren oder wiederkehrende SaaS-Abos zu bezahlen.
+**B2B Travel Agency Accounting Excel Template (`.xlsx`)** und **kostenloser webbasierter Tour-Operator-Gewinnrechner**, maßgeschneidert für **Destination Management Companies (DMCs)**, **eingehende Tour-Operatoren** und **Großhandels-Reiseagenturen**. **Theseus Vacations workshop** automatisiert **Job Costing pro Buchung**, **Bruttomargenanalyse pro PAX**, **Altersstruktur der Kundenforderungen (AR)**, **Abstimmung der Verbindlichkeiten gegenüber lokalen Lieferanten (AP)**, **multiwährungige FX-Abrechnung (`EUR`, `BAM`, `USD`)** und **monatliche GuV- sowie operative Cashflow-Berichterstattung der Reiseagentur** innerhalb einer einzigen vernetzten **Finanzabwicklungs-Tabellenvorlage für Reiseunternehmen**—ohne schwere Reise-ERP-Software zu installieren oder wiederkehrende SaaS-Abos zu bezahlen.
 
 Selbst bei voll ausgelasteter Gruppenbuchungspipeline und rekordhohen fakturierten Umsätzen kann eine **B2B-Reiseagentur** oder ein **eingehender DMC** leicht die finanzielle Kontrolle verlieren, wenn sie drei zentrale Fragen des **Reise-Management-Rechnungswesens** nicht beantworten kann:
 
@@ -162,7 +162,7 @@ Betrachten Sie eine eingehende Gruppenreise, die für **12.000 €** an einen in
 
 Doch die Margenanalyse ist nur die halbe Gleichung. Wenn der überseeische Käufer nur **6.000 €** Anzahlungen überwiesen hat, während Ihre Agentur bereits **8.000 €** Lieferanten-Vorauszahlungen ausgezahlt hat, entzieht eine profitable Buchung dem Working Capital Ihres Unternehmens aktiv **2.000 €**.
 
-Ich habe **RT Vacations Balkan** rund um **produktifiziertes Finanzdenken** gebaut: die Verwandlung isolierter Tour-Kalkulationsblätter, manueller Rechnungsordner und reaktiver Kontostand-Prüfungen in ein einheitliches **DMC-Management-Rechnungslegungsmodell**. Es befähigt Reiseveranstalter, Margenerosion früh zu erkennen, B2B-Kreditdisziplin durchzusetzen, Lieferantenabwicklungen präzise zu planen und profitable Reiserouten mit Zuversicht zu skalieren.
+Ich habe **Theseus Vacations workshop** rund um **produktifiziertes Finanzdenken** gebaut: die Verwandlung isolierter Tour-Kalkulationsblätter, manueller Rechnungsordner und reaktiver Kontostand-Prüfungen in ein einheitliches **DMC-Management-Rechnungslegungsmodell**. Es befähigt Reiseveranstalter, Margenerosion früh zu erkennen, B2B-Kreditdisziplin durchzusetzen, Lieferantenabwicklungen präzise zu planen und profitable Reiserouten mit Zuversicht zu skalieren.
 
 ---
 

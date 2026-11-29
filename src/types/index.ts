@@ -1,5 +1,5 @@
 /**
- * RT Vacations Balkan - B2B Travel Finance & Order Profit Management System
+ * Theseus Vacations workshop - B2B Travel Finance & Order Profit Management System
  * Core Data Models & Type Definitions
  */
 

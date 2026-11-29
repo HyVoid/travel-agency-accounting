@@ -1,10 +1,10 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Plantilla de Excel para la Contabilidad de Agencias de Viajes B2B (.xlsx) y Calculadora de Rentabilidad para Tour Operators — Rastreador de Liquidaciones Financieras para DMC | RT Vacations Balkan
+# Plantilla de Excel para la Contabilidad de Agencias de Viajes B2B (.xlsx) y Calculadora de Rentabilidad para Tour Operators — Rastreador de Liquidaciones Financieras para DMC | Theseus Vacations workshop
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/cb659a58-4e78-464d-bcee-5b144d34575d" />
 
 
-**La plantilla de Excel para la contabilidad de agencias de viajes B2B (`.xlsx`)** y la **calculadora web gratuita de rentabilidad para tour operators** están diseñadas específicamente para **empresas de gestión de destinos (DMCs)**, **tour operators receptivos** y **agencias de viajes mayoristas**. **RT Vacations Balkan** automatiza el **costeo de trabajos de tours por reserva**, el **análisis del margen bruto por PAX**, el **vencimiento de las cuentas por cobrar (AR) de clientes**, la **conciliación de las cuentas por pagar (AP) de proveedores locales**, la **liquidación multimoneda FX (`EUR`, `BAM`, `USD`)** y el **reporting mensual del P&L de la agencia de viajes y del flujo de caja operativo**, todo dentro de una única **hoja de cálculo de liquidaciones financieras de viajes** conectada, sin instalar software ERP de viajes pesado ni pagar suscripciones SaaS recurrentes.
+**La plantilla de Excel para la contabilidad de agencias de viajes B2B (`.xlsx`)** y la **calculadora web gratuita de rentabilidad para tour operators** están diseñadas específicamente para **empresas de gestión de destinos (DMCs)**, **tour operators receptivos** y **agencias de viajes mayoristas**. **Theseus Vacations workshop** automatiza el **costeo de trabajos de tours por reserva**, el **análisis del margen bruto por PAX**, el **vencimiento de las cuentas por cobrar (AR) de clientes**, la **conciliación de las cuentas por pagar (AP) de proveedores locales**, la **liquidación multimoneda FX (`EUR`, `BAM`, `USD`)** y el **reporting mensual del P&L de la agencia de viajes y del flujo de caja operativo**, todo dentro de una única **hoja de cálculo de liquidaciones financieras de viajes** conectada, sin instalar software ERP de viajes pesado ni pagar suscripciones SaaS recurrentes.
 
 Incluso con un pipeline completo de reservas grupales y una facturación récord, una **agencia de viajes B2B** o un **DMC receptivo** puede perder fácilmente el control financiero si no puede responder tres preguntas fundamentales de la **contabilidad de gestión de viajes**:
 
@@ -162,7 +162,7 @@ Considera un tour grupal receptivo vendido a un mayorista internacional de viaje
 
 Sin embargo, el análisis del margen es solo la mitad de la ecuación. Si el comprador extranjero solo ha transferido **€6,000** en depósitos mientras tu agencia ya ha desembolsado **€8,000** en prepagos a proveedores, una reserva rentable drena activamente **€2,000** del capital de trabajo de tu empresa.
 
-Construí **RT Vacations Balkan** en torno a un **razonamiento financiero productizado**: transformar hojas de costeo de tours desconectadas, carpetas manuales de facturas y comprobaciones reactivas del saldo bancario en un **modelo unificado de contabilidad de gestión para DMC**. Permite a los operadores de viajes detectar temprano la erosión del margen, imponer disciplina crediticia B2B, programar las liquidaciones con proveedores con precisión y escalar rutas de viajes rentables con confianza.
+Construí **Theseus Vacations workshop** en torno a un **razonamiento financiero productizado**: transformar hojas de costeo de tours desconectadas, carpetas manuales de facturas y comprobaciones reactivas del saldo bancario en un **modelo unificado de contabilidad de gestión para DMC**. Permite a los operadores de viajes detectar temprano la erosión del margen, imponer disciplina crediticia B2B, programar las liquidaciones con proveedores con precisión y escalar rutas de viajes rentables con confianza.
 
 ---
 

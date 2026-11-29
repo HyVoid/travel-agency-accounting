@@ -1,6 +1,6 @@
 /**
  * CSV Import & Export Utilities
- * RT Vacations Balkan
+ * Theseus Vacations workshop
  */
 
 import {

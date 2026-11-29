@@ -1,5 +1,5 @@
 /**
- * Initial Master Data & Realistic Sample Data for RT Vacations Balkan
+ * Initial Master Data & Realistic Sample Data for Theseus Vacations workshop
  * Covering Bosnia & Herzegovina, Montenegro, Croatia, and Western Balkans
  */
 

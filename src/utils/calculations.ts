@@ -1,6 +1,6 @@
 /**
  * Real-time Financial Calculation Engine & Diagnostic Formulas
- * RT Vacations Balkan
+ * Theseus Vacations workshop
  */
 
 import {

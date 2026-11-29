@@ -1,10 +1,10 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Modèle Comptable Excel (.xlsx) pour Agence de Voyages B2B & Calculateur de Rentabilité pour Tour Operator — Suivi des Règlements Financiers DMC | RT Vacations Balkan
+# Modèle Comptable Excel (.xlsx) pour Agence de Voyages B2B & Calculateur de Rentabilité pour Tour Operator — Suivi des Règlements Financiers DMC | Theseus Vacations workshop
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/cb659a58-4e78-464d-bcee-5b144d34575d" />
 
 
-**Le modèle comptable Excel pour agence de voyages B2B (`.xlsx`)** et le **calculateur gratuit de rentabilité pour Tour Operator accessible via le web** sont spécialement conçus pour les **Destination Management Companies (DMCs)**, les **tour operators réceptifs** et les **agences de voyages grossistes**. **RT Vacations Balkan** automatise le **calcul analytique des coûts de voyage par réservation**, l'**analyse de la marge brute par PAX**, le **suivi de l'ancienneté des comptes clients (AR)**, le **rapprochement des comptes fournisseurs (AP) locaux**, le **règlement multidevise FX (`EUR`, `BAM`, `USD`)** et le **reporting mensuel de compte de résultat et de trésorerie d'exploitation de l'agence de voyages** au sein d'un seul **tableur de règlements financiers de voyage** connecté — sans installer de lourd logiciel ERP de voyage ni payer d'abonnements SaaS récurrents.
+**Le modèle comptable Excel pour agence de voyages B2B (`.xlsx`)** et le **calculateur gratuit de rentabilité pour Tour Operator accessible via le web** sont spécialement conçus pour les **Destination Management Companies (DMCs)**, les **tour operators réceptifs** et les **agences de voyages grossistes**. **Theseus Vacations workshop** automatise le **calcul analytique des coûts de voyage par réservation**, l'**analyse de la marge brute par PAX**, le **suivi de l'ancienneté des comptes clients (AR)**, le **rapprochement des comptes fournisseurs (AP) locaux**, le **règlement multidevise FX (`EUR`, `BAM`, `USD`)** et le **reporting mensuel de compte de résultat et de trésorerie d'exploitation de l'agence de voyages** au sein d'un seul **tableur de règlements financiers de voyage** connecté — sans installer de lourd logiciel ERP de voyage ni payer d'abonnements SaaS récurrents.
 
 Même avec un carnet de réservations de groupes bien rempli et un chiffre d'affaires facturé record, une **agence de voyages B2B** ou un **DMC réceptif** peut facilement perdre le contrôle financier s'il ne peut répondre à trois questions fondamentales de **comptabilité de gestion de voyage** :
 
@@ -162,7 +162,7 @@ Considérez un voyage de groupe réceptif vendu à un grossiste voyage internati
 
 Pourtant, l'analyse de marge n'est que la moitié de l'équation. Si l'acheteur étranger n'a versé que **6 000 €** d'acomptes alors que votre agence a déjà décaissé **8 000 €** de prépaiements fournisseurs, une réservation rentable draine activement **2 000 €** du fonds de roulement de votre entreprise.
 
-J'ai construit **RT Vacations Balkan** autour d'un **raisonnement financier industrialisé** : transformer des feuilles de calcul de coûts déconnectées, des dossiers de factures manuels et des vérifications réactives de solde bancaire en un **modèle de comptabilité de gestion DMC** unifié. Il permet aux opérateurs de voyage de repérer tôt l'érosion des marges, d'imposer une discipline de crédit B2B, de planifier précisément les règlements fournisseurs et de développer des itinéraires de voyage rentables en toute confiance.
+J'ai construit **Theseus Vacations workshop** autour d'un **raisonnement financier industrialisé** : transformer des feuilles de calcul de coûts déconnectées, des dossiers de factures manuels et des vérifications réactives de solde bancaire en un **modèle de comptabilité de gestion DMC** unifié. Il permet aux opérateurs de voyage de repérer tôt l'érosion des marges, d'imposer une discipline de crédit B2B, de planifier précisément les règlements fournisseurs et de développer des itinéraires de voyage rentables en toute confiance.
 
 ---
 

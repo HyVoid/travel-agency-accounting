@@ -1,10 +1,10 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# B2B Travel Agency Accounting Excel Template (.xlsx) & Tour Operator Profit Calculator — Financiële vereffeningstracker voor DMC's | RT Vacations Balkan
+# B2B Travel Agency Accounting Excel Template (.xlsx) & Tour Operator Profit Calculator — Financiële vereffeningstracker voor DMC's | Theseus Vacations workshop
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/cb659a58-4e78-464d-bcee-5b144d34575d" />
 
 
-**B2B Travel Agency Accounting Excel Template (`.xlsx`)** en **gratis webgebaseerde Tour Operator Profit Calculator**, speciaal gebouwd voor **Destination Management Companies (DMC's)**, **incoming touroperators** en **groothandelsreisbureaus**. **RT Vacations Balkan** automatiseert **tour-taakcosting per boeking**, **brutomargeanalyse per PAX**, **veroudering van klantenvorderingen (AR)**, **afstemming van schulden bij lokale leveranciers (AP)**, **multivaluta-FX-vereffening (`EUR`, `BAM`, `USD`)** en **maandelijkse P&L- en operationele kasstroomrapportage voor reisbureaus** binnen één onderling verbonden **financieel vereffeningswerkblad voor reizen** — zonder zware travel ERP-software te installeren of terugkerende SaaS-abonnementen te betalen.
+**B2B Travel Agency Accounting Excel Template (`.xlsx`)** en **gratis webgebaseerde Tour Operator Profit Calculator**, speciaal gebouwd voor **Destination Management Companies (DMC's)**, **incoming touroperators** en **groothandelsreisbureaus**. **Theseus Vacations workshop** automatiseert **tour-taakcosting per boeking**, **brutomargeanalyse per PAX**, **veroudering van klantenvorderingen (AR)**, **afstemming van schulden bij lokale leveranciers (AP)**, **multivaluta-FX-vereffening (`EUR`, `BAM`, `USD`)** en **maandelijkse P&L- en operationele kasstroomrapportage voor reisbureaus** binnen één onderling verbonden **financieel vereffeningswerkblad voor reizen** — zonder zware travel ERP-software te installeren of terugkerende SaaS-abonnementen te betalen.
 
 Zelfs met een volle pipeline van groepsboekingen en recordomzet op facturen kan een **B2B-reisbureau** of **incoming DMC** gemakkelijk de financiële controle verliezen als het drie kernvragen van **reismanagementboekhouding** niet kan beantwoorden:
 
@@ -162,7 +162,7 @@ Neem een incoming groepstour die aan een internationale reisgroothandelaar wordt
 
 Toch is margeanalyse slechts de helft van het verhaal. Als de overzeese koper slechts **€6.000** aan aanbetalingen heeft overgemaakt, terwijl uw bureau al **€8.000** aan leveranciersvooruitbetalingen heeft gedaan, trekt een winstgevende boeking actief **€2.000** uit het werkkapitaal van uw bedrijf.
 
-Ik heb **RT Vacations Balkan** gebouwd rond **geproductiseerd financieel redeneren**: losse tourcosting-sheets, handmatige factuurmappen en reactieve banksaldocontroles omvormen tot één uniform **DMC-managementboekhoudmodel**. Het stelt reisoperators in staat om marge-erosie vroegtijdig te signaleren, B2B-kredietdiscipline af te dwingen, leveranciersvereffeningen nauwkeurig in te plannen en winstgevende reisroutes met vertrouwen op te schalen.
+Ik heb **Theseus Vacations workshop** gebouwd rond **geproductiseerd financieel redeneren**: losse tourcosting-sheets, handmatige factuurmappen en reactieve banksaldocontroles omvormen tot één uniform **DMC-managementboekhoudmodel**. Het stelt reisoperators in staat om marge-erosie vroegtijdig te signaleren, B2B-kredietdiscipline af te dwingen, leveranciersvereffeningen nauwkeurig in te plannen en winstgevende reisroutes met vertrouwen op te schalen.
 
 ---
 
