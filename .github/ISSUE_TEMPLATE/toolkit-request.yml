@@ -1,0 +1,66 @@
+name: 💡 Early-Access Feedback & Feature / Toolkit Request
+description: Help shape the upcoming $59 full SMB edition! Share usability friction, request a travel agency feature, or suggest a brand-new Excel toolkit.
+title: "[Feedback]: "
+labels: ["early-access-feedback", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 👋 Thanks for Testing Early-Access v1.0!
+        We are continuously updating this workbook to build a **simple, cost-friendly Excel alternative** for small and medium travel agencies (planned **$59 one-time** full edition—so you never have to pay for bloated ERP software). Your real-world feedback directly decides what we build next!
+
+        *(Privacy note: Please do not share real client names, supplier invoices, or confidential financial files.)*
+
+  - type: dropdown
+    id: feedback_category
+    attributes:
+      label: What kind of feedback or request is this?
+      options:
+        - Usability / Onboarding feedback (something felt confusing or clunky in v1.0)
+        - Feature request for the planned $59 full Travel Agency SMB edition
+        - Improvement to an existing dashboard, formula, or report
+        - Request a brand-new Excel toolkit for another travel workflow (e.g., Itinerary Quoting, Guide Payroll, MICE Budgeting)
+        - Request a brand-new Excel toolkit for another small-business scenario
+    validations:
+      required: true
+
+  - type: textarea
+    id: workflow_pain
+    attributes:
+      label: What daily business decision or spreadsheet headache are you trying to solve?
+      description: Describe what you tried to do, what worked well, or what feature would save you the most time every week.
+      placeholder: |
+        Example:
+        - What I tested: Logged a 20-PAX group tour with 2 client deposits and 6 hotel bills.
+        - What felt clunky or missing: I'd love a simple tab to compare our initial itinerary quote against actual supplier bills...
+    validations:
+      required: true
+
+  - type: textarea
+    id: friction_notes
+    attributes:
+      label: Anything confusing during setup or first use? (Optional)
+      description: Even small wording, layout, or dropdown friction helps us make the sheet easier for non-accountants.
+      placeholder: "e.g., Switching base currency from EUR to USD took me a minute to find..."
+    validations:
+      required: false
+
+  - type: input
+    id: agency_context
+    attributes:
+      label: Your Role & Team Size (Optional)
+      placeholder: "e.g., Founder of a 3-person inbound DMC / Tour Planner / Part-time Bookkeeper"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority_signal
+    attributes:
+      label: How important is this improvement for your agency?
+      options:
+        - Nice to have someday
+        - Would save me hours every month
+        - Must-have — this would make the planned $59 full SMB edition a no-brainer for us
+        - Urgent — I'd gladly buy a dedicated plug-and-play Excel toolkit for this workflow
+    validations:
+      required: false
