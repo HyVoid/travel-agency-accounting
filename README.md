@@ -4,35 +4,74 @@
 
 <img width="1920" height="790" alt="B2B Travel Agency Accounting Excel Template and Executive Financial Dashboard Preview" src="https://github.com/user-attachments/assets/cb659a58-4e78-464d-bcee-5b144d34575d" />
 
-**Microsoft 365 & Excel 2021+** · **Zero Macros (100% Native Formulas)** · **Multi-Currency FX** · **21 Built-In Audit Checks** · **Free / Pay What You Want**
+**Early-Access v1.0 (Free / PWYW · Planned Full SMB Edition: $59 One-Time)** · **Microsoft 365 & Excel 2021+** · **Zero Macros** · **Multi-Currency FX** · **21 Built-In Audit Checks**
 
 **Fully booked tour calendar, yet your bank account still feels tight?**
 
-Stop guessing your margins across fragile spreadsheets—and skip the $500/month travel ERP software. This **plug-and-play B2B Travel Agency Accounting Excel Template (`.xlsx`)** and **Free Interactive Tour Operator Profit Calculator** gives **Destination Management Companies (DMCs)**, **inbound tour operators**, and **wholesale travel agencies** instant, CFO-level clarity over **per-tour profit**, **profit per passenger (`PAX`)**, **unpaid B2B deposits (AR)**, **local hotel & coach bills (AP)**, **multi-currency FX**, and **real bank cash flow**—inside one clean, ready-to-use Excel workbook.
+Stop guessing your margins across fragile spreadsheets—and **stop paying $300–$500 every single month for bloated travel ERP software packed with complex enterprise features your team will never use**.
 
-**No accounting degree. No complex IT setup. No monthly subscription.** Just open the file, log your bookings and bills, and walk into your next partner or supplier meeting completely in control of your numbers—in under 10 minutes.
+This **plug-and-play B2B Travel Agency Accounting Excel Template (`.xlsx`)** and **Free Interactive Tour Operator Profit Calculator** is built specifically for **small and medium Destination Management Companies (DMCs)**, **inbound tour operators**, and **wholesale travel agencies** that want **simple, cost-friendly financial control** without enterprise software bloat. Track **per-tour profit**, **profit per passenger (`PAX`)**, **unpaid B2B deposits (AR)**, **local hotel & coach bills (AP)**, **multi-currency FX**, and **real bank cash flow**—inside one clean Microsoft Excel workbook.
 
-> ### 🎁 Start Seeing Real Tour Profits in 60 Seconds — Free / Pay What You Want
+**No accounting degree. No bloated software modules. No recurring subscription.** Just open the file, log your trips and bills, and walk into your next partner or supplier meeting completely in control of your numbers—in under 10 minutes.
+
+> ### 🚀 Early-Access Initial Release: Try It Free / Pay What You Want Today *(Planned Full Edition: $59 One-Time)*
 >
-> Test the workflow right in your browser, or head to our storefront to download the complete offline Microsoft Excel workbook (**enter `$0` for free access, or Pay What You Want**).
+> This workbook is currently in its **initial early-access development stage** and will be **continuously updated** with community feedback to become a complete, rock-solid, easy-to-use Excel accounting toolkit for small and medium travel businesses.
 >
-> - 📥 **[Download the Complete Excel Workbook (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)** — *Full permanent offline Microsoft Excel template (no macros, no expiring trial, up to 2,000 rows per ledger). Built for real daily agency operations.*
+> - **Planned Full-Featured Retail Price:** **$59 one-time** — designed for maximum value for money so SMBs never have to pay recurring ERP fees for bloated features they do not need.
+> - **Early-Access Price Today:** **`$0` / Pay What You Want** — test-drive the full core 8-tab workbook on your real bookings right now, and help shape upcoming updates with your honest feedback!
+>
+> - 📥 **[Download the Early-Access Excel Workbook (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)** — *Permanent offline Microsoft Excel template (no macros, no expiring trial, up to 2,000 rows per ledger). Enter `$0` to try it free, or chip in any amount to support continuous updates.*
 > - 🌐 **[Try the Free Interactive Browser Calculator (Zero Install)](https://hyvoid.github.io/travel-agency-accounting-excel-template/)** — *Test-drive tour costing, partial B2B deposits, and cash flow simulations live in your browser before downloading.*
-> - 👀 **[Preview the Sheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/1mw_ZDLTIghSTBlDHtM6BWmzYjaBq_Xpt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)** — *Inspect the 8-tab layout and dashboard visuals first.* *(Note: Google Sheets preview shows `#NAME?` warnings on modern Excel Dynamic Array formulas—download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
+> - 👀 **[Preview the Sheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/1mw_ZDLTIghSTBlDHtM6BWmzYjaBq_Xpt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)** — *Inspect the 8-tab layout and dashboard visuals first.* *(Note: Google Sheets preview displays `#NAME?` warnings on modern Excel Dynamic Array formulas—download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
+> - 💬 **[Welcome Early Feedback — Suggest Features or Report Edge Cases](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml)** — *Tell us what daily agency workflow you want simplified next so we can build it into upcoming updates.*
 
 *Pre-loaded with a realistic sample DMC dataset (**RT Vacations Balkan**) so you can see live dashboards working out of the box—then clear the sample rows in 60 seconds and use it for any destination or currency worldwide (`EUR`, `USD`, `GBP`, `AUD`, `CAD`, `BAM`, etc.).*
 
 ---
 
-## From Daily Spreadsheet Stress to Instant CFO Clarity
+## High Value, Zero Bloat: Why SMB Agencies Skip $500/Month Travel ERPs
 
-Even when sales are booming, small-to-medium travel agencies and DMCs lose sleep when they cannot quickly answer **three everyday questions**:
+Most enterprise travel ERPs force lean agencies to pay **$3,600–$6,000+ every year** for sprawling IT modules they never open—while founders still struggle to answer **three everyday business questions**:
 
 1. **Did this tour actually make money?** After hotels, charter coaches, guides, meals, and entrance tickets, what is our real **net profit per tour** and **profit per passenger (`PAX`)**?
 2. **Who owes us—and who must be paid before cut-off?** Which overseas B2B buyers have **overdue deposits**, and which **local hotels** need prepayment before room release deadlines?
-3. **Why is bank cash tight when sales look great?** Are we keeping real cash, or quietly funding overseas clients' credit terms out of our own pocket?
+3. **Why is bank cash tight when sales look great?** Are we keeping real cash, or quietly funding overseas clients' credit terms out of our own working capital?
 
-Instead of wrestling with broken formulas, this **travel agency financial management template** automates all six daily controls for you:
+| Comparison Dimension | Bloated Travel ERP Software | **Planned Full SMB Edition** | **Early-Access v1.0 (Today)** |
+| :--- | :--- | :--- | :--- |
+| **Pricing Model** | **$300–$500 / month** *(recurring forever)* | **$59 one-time** *(cost-friendly SMB license)* | **`$0` / Pay What You Want** *(early testing)* |
+| **Feature Scope** | Heavy enterprise modules you rarely use | Complete, streamlined SMB agency toolkit | Full core 8-tab engine + continuous updates |
+| **Setup & Learning Curve** | Weeks of onboarding & IT setup | Under 10 minutes in familiar Microsoft Excel | Under 10 minutes + realistic demo dataset |
+| **Hidden Lock-In / Macros** | Vendor lock-in & seat fees | 100% offline `.xlsx`, zero VBA macros | 100% offline `.xlsx`, zero VBA macros |
+| **Your Voice in the Product** | Enterprise roadmap only | Shaped by real small-agency operators | **Direct input—your feedback drives updates** |
+
+---
+
+## Early-Access Roadmap: Ready Today & Continuously Evolving
+
+We believe in being 100% transparent: this toolkit is in its **initial early-access release**, already powering a full core accounting workflow today while actively expanding toward our **$59 full-featured SMB edition**.
+
+- **✅ Live & Ready to Use Today (v1.0 Core Engine):**
+  - Complete **4-layer, 8-worksheet** Microsoft Excel architecture (up to 2,000 rows per ledger, expandable anytime).
+  - Booking-level **Tour Job Costing**, **Gross Margin (%)**, and **Profit per Passenger (`PAX`)**.
+  - Append-only **B2B Customer Receivables (AR)** and **Local Supplier Payables (AP)** with partial deposit & prepayment tracking.
+  - **Multi-Currency FX Normalization** with optional historical rate locking.
+  - Parallel **Travel-Month Tour P&L** vs. **Actual Monthly Bank Cash Flow** + Fixed Overhead (`SG&A`) separation.
+  - **21 built-in automated error guardrails** and a one-page print-ready Executive Dashboard.
+- **🛠️ Actively Developing for the Planned $59 Full Edition *(Shaped by Early Users)*:**
+  - Faster onboarding helpers and streamlined sample-data cleanup guides.
+  - Deeper seasonal & multi-year comparison views for repeat tour routes.
+  - Enhanced upcoming supplier cut-off & short-term cash-gap warning panels.
+  - Expanded agency workflows requested directly by early-access operators *(such as itinerary quote-to-actual variance tracking and smoother split-wire handling)*.
+
+> **👉 Try it on one real booking and tell us what you think!** Every piece of feedback—whether a tiny usability friction point or a dream dashboard metric—directly shapes the next update: **[Submit Feedback or a Feature Idea](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml)**.
+
+---
+
+## From Daily Financial Headaches to Instant Clarity
+
+Built for cost-conscious SMBs who want straightforward tools that just work, this workbook automates all six daily financial controls in one familiar Excel file:
 
 | Your Everyday Headache | Built-In Module | What Happens Automatically for You |
 | :--- | :--- | :--- |
@@ -51,11 +90,11 @@ Why isn't a single "profit" number enough to run a travel agency? Consider a rea
 
 | Transaction Record | Value | Automated Dashboard Output | Calculation | Result |
 | :--- | :--- | :--- | :--- | :--- |
-| **Passengers (`PAX`)** | `20` | **Booking Gross Profit** | $\$8{,}000 - \$6{,}200$ *(in €)* | **€1,800** |
-| **B2B Sales Invoice** | **€8,000** | **Gross Margin (%)** | $€1{,}800 \div €8{,}000$ | **22.5%** |
-| **Land Supplier Bills** | **€6,200** | **Revenue / Profit per PAX** | $€8{,}000 \div 20$ / $€1{,}800 \div 20$ | **€400 / €90** |
-| **Client Deposit Collected** | **€4,000** | **Unpaid Client Balance (AR)** | $€8{,}000 - €4{,}000$ | **€4,000** |
-| **Supplier Prepayment Paid** | **€3,100** | **Unpaid Supplier Bills (AP)** | $€6{,}200 - €3{,}100$ | **€3,100** |
+| **Passengers (`PAX`)** | `20` | **Booking Gross Profit** | $8{,}000 - 6{,}200$ *(EUR)* | **€1,800** |
+| **B2B Sales Invoice** | **€8,000** | **Gross Margin (%)** | $1{,}800 \div 8{,}000$ | **22.5%** |
+| **Land Supplier Bills** | **€6,200** | **Revenue / Profit per PAX** | $8{,}000 \div 20$ / $1{,}800 \div 20$ | **€400 / €90** |
+| **Client Deposit Collected** | **€4,000** | **Unpaid Client Balance (AR)** | $8{,}000 - 4{,}000$ | **€4,000** |
+| **Supplier Prepayment Paid** | **€3,100** | **Unpaid Supplier Bills (AP)** | $6{,}200 - 3{,}100$ | **€3,100** |
 
 **What you see in 5 seconds:** The tour earned a healthy **22.5% gross margin (€1,800)**, *but* you are still waiting on **€4,000** from the overseas buyer while owing **€3,100** to local hotels and coaches. Instead of guessing from your bank balance, you know immediately to collect the remaining client wire before final supplier cut-off dates hit.
 
@@ -63,22 +102,22 @@ Why isn't a single "profit" number enough to run a travel agency? Consider a rea
 
 ## Up and Running in 4 Simple Steps (No Accounting Background Needed)
 
-Designed for hands-on operators who want trustworthy answers today—not a 3-week ERP onboarding:
+Designed for hands-on SMB operators who want trustworthy answers today—not a 3-week ERP onboarding:
 
 1. **Set Your Currency & Target Margin (2 Minutes):** Open `01_Setup_Lists` to pick your base currency (e.g., `EUR`, `USD`, `GBP`, `BAM`, or any local currency), enter reference FX rates, and set your target gross margin (%) and overdue warning days.
    - 👉 **[Try Step 1 Live in the Free Browser Sandbox](https://hyvoid.github.io/travel-agency-accounting-excel-template/)**
 2. **Log Bookings, Invoices & Supplier Bills as They Happen:** Assign each confirmed FIT or Group trip one unique `Booking ID`. Log customer invoices and incoming hotel/bus/guide bills under that same `Booking ID`. When a partial deposit or supplier wire hits the bank, add one dated row in `05_Payment_Register`—never overwrite original numbers.
 3. **Check Your Live Executive P&L & Cash Flow Dashboard:** Switch to `07_Calculation_Engine` and `08_Financial_Dashboard`—zero formula dragging needed. Spot low-margin tours, missing supplier bills, overdue overseas buyers, and real monthly cash flow at a glance.
-4. **Run a Stress-Free 10-Minute Weekly Routine:** Save the offline `.xlsx` file as your permanent agency tracker, review overdue AR/AP every Monday, and print or export the one-page landscape dashboard (`Ctrl + P`) for partner updates.
-   - 👉 **[Download the Permanent Excel Workbook (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)**
+4. **Run a 10-Minute Weekly Routine & Help Us Improve It:** Save the offline `.xlsx` file as your agency tracker, review overdue AR/AP every Monday, print the one-page landscape dashboard (`Ctrl + P`), and share any suggestions so we can keep making the workbook simpler and stronger!
+   - 👉 **[Download the Early-Access Excel Workbook (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)**
 
 ---
 
-## Built for Practical Operators, Not Enterprise IT Teams
+## Built for Lean SMB Operators—Not Enterprise IT Teams
 
-Whether you are launching a growing inbound DMC or cleaning up years of messy back-office spreadsheets, this workbook gives you big-agency control at a fraction of the cost:
+Whether you are growing an inbound DMC or cleaning up years of messy back-office spreadsheets, this workbook delivers big-agency visibility at a genuinely SMB-friendly price—**planned at just $59 one-time for the upcoming full-featured edition, and open Free / Pay What You Want during early access**:
 
-- **Boutique DMC Founders & Agency Owners (`Free Travel ERP Alternative`):** Outgrown manual spreadsheets, unwilling to burn $500+/month on bloated travel ERP subscriptions.
+- **Boutique DMC Founders & Agency Owners (`Cost-Friendly Travel ERP Alternative`):** Outgrown manual spreadsheets, unwilling to pay $300–$500/month for bloated ERP modules you never use.
 - **Inbound Tour Planners & Operations Managers (`DMC Tour Costing & Supplier Tracker`):** Coordinating multi-day group tours, FIT itineraries, and MICE programs across dozens of local hotels, guides, and transport suppliers.
 - **Office Coordinators & Part-Time Bookkeepers (`AR/AP Aging & Margin Calculator`):** Need an organized, mistake-proof Excel system with dropdown menus and built-in audit checks—zero coding or advanced Excel skills required.
 
@@ -88,9 +127,10 @@ Whether you are launching a growing inbound DMC or cleaning up years of messy ba
 - **Audit Wholesale Buyers at Year-End:** Quickly see that *Partner A* brought €150,000 in sales at an 8% margin with 60-day late payments, while *Partner B* brought €80,000 at a 24% margin paid upfront—giving you hard numbers to renegotiate next season's rates.
 - **Know Your Monthly PAX Breakeven:** Compare monthly tour gross profit against fixed office overhead (rent, payroll, GDS fees, trade shows) to know exactly how many paying passengers (`PAX`) you need each month to stay profitable.
 
-> **Compatibility & Scope Notice (Please Read Before Downloading):**
+> **Compatibility & Early-Access Scope Notice (Please Read Before Downloading):**
 > - **Software Required:** Requires **Microsoft 365, Excel 2021+, Excel 2024, or Microsoft Excel for the Web**. Uses modern native Dynamic Array formulas (`XLOOKUP`, `FILTER`, `LET`, `UNIQUE`, `SORT`, `SUMIFS`) with **zero VBA macros**. *Not compatible with Google Sheets, Apple Numbers, or legacy Excel 2016/2019.*
 > - **Operational Decision Tool:** Built for **internal management accounting, tour job costing, AR/AP control, and cash flow tracking**. It complements—rather than replaces—your country's statutory tax filing software or certified CPA general ledger.
+> - **Early-Access Development Stage:** You get the fully functional 8-tab core workbook right away, and we are actively polishing and expanding it toward the **$59 full-featured SMB edition**. Your feedback, edge cases, and workflow requests directly guide upcoming releases!
 
 ---
 
@@ -221,7 +261,7 @@ Most calculation columns use native Excel **Dynamic Array** formulas entered in 
 | 18 | `Operating Overhead Separation` | SG&A expenses recorded strictly in `06_Operating_Expenses`. | Prevents office overhead from distorting tour gross margin. |
 | 19 | `Expense Cash Status` | Tagged explicitly as `Paid` or `Unpaid`. | Only `Paid` expenses deduct from Monthly Net Cash Flow. |
 | 20 | `Dynamic Array Spill Zones` | Output areas kept clear of manual edits. | Native Excel `#SPILL!` obstruction protection. |
-| 21 | `Default Ledger Capacity` | Pre-configured for `rows 5–2000` per transaction sheet (`66` inputs / `77` outputs). | Expandable consistently up to ~10,000+ rows (recommended <50,000 for speed). |
+| 21 | `Default Ledger Capacity` | Pre-configured for `rows 5–2000` per transaction sheet (`66` inputs / `77` outputs). | Expandable consistently up to ~10,000+ rows (recommended $<50{,}000$ for speed). |
 
 ---
 
@@ -320,9 +360,9 @@ Most calculation columns use native Excel **Dynamic Array** formulas entered in 
 ## Frequently Asked Questions (FAQ)
 
 <details>
-<summary><strong>Is this Excel template really free? What's the catch?</strong></summary>
+<summary><strong>Why is this workbook Free / Pay What You Want right now? What is the planned price?</strong></summary>
 <br>
-No catch! This workbook is offered on a <strong>Free / Pay What You Want</strong> model as part of the <strong>Theseus Workshop</strong> library of plug-and-play business decision toolkits. Enter <code>$0</code> on the download page to get the complete, unrestricted offline <code>.xlsx</code> file immediately—or leave a voluntary tip if it saves you hours of spreadsheet headaches. When your agency grows and you need toolkits for other financial bottlenecks, we hope you'll check out our full shop!
+This workbook is currently in its <strong>initial early-access development stage</strong>. Our goal is to build the most practical, easy-to-use, cost-friendly Excel financial toolkit for small and medium travel agencies—giving you high value for money without forcing you to pay $300–$500/month for bloated ERP features you never use. Once all planned enhancements and community-requested modules are complete, the full-featured edition is expected to retail at a <strong>budget-friendly one-time price of $59</strong>. Right now, we are opening early access on a <strong>Free / Pay What You Want</strong> basis: enter <code>$0</code> to download and test the complete current <code>.xlsx</code> workbook immediately, or leave a voluntary tip to support ongoing development—and please share your honest feedback to help shape upcoming releases!
 </details>
 
 <details>
@@ -352,23 +392,24 @@ Timing mismatches between <strong>Accounts Receivable (AR)</strong> and <strong>
 <details>
 <summary><strong>Can this replace paid travel agency ERP software?</strong></summary>
 <br>
-For small-to-medium inbound tour operators, boutique DMCs, and wholesale travel agencies handling up to ~2,000+ transactions per ledger annually, yes—this native Excel workbook delivers booking-level job costing, multi-currency AR/AP aging, and executive P&L dashboards without recurring $500+/month ERP fees.
+For small-to-medium inbound tour operators, boutique DMCs, and wholesale travel agencies handling up to ~2,000+ transactions per ledger annually, yes—this native Excel workbook delivers booking-level job costing, multi-currency AR/AP aging, and executive P&L dashboards without recurring $300–$500/month ERP fees or complex enterprise software bloat.
 </details>
 
 ---
 
-## Ready to Take Control of Your Tour Margins & Bank Cash Flow?
+## Grab Early Access Today & Help Shape the Planned $59 Full Edition
 
-Get CFO-level clarity in minutes without paying enterprise software prices:
+Get simple, cost-friendly financial clarity in minutes—without paying for bloated software features your agency does not need:
 
-- 📥 **[Download the B2B Travel Agency Accounting Excel Template (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)**
+- 📥 **[Download the Early-Access Excel Template (.xlsx) — Free / Pay What You Want](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)** *(Planned full-featured SMB edition: $59 one-time)*
 - 🌐 **[Test-Drive the Free Interactive Browser Calculator](https://hyvoid.github.io/travel-agency-accounting-excel-template/)**
+- 💡 **[Share Early-Access Feedback or Suggest a Feature](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml)**
 
 ---
 
 ## More Plug-and-Play Business Decision Toolkits from Theseus Workshop
 
-This free template is your introduction to the **Theseus Workshop Business Decision Toolbox**—a practical collection of ready-to-use Excel financial models built for hands-on operators who want **big clarity for a small price**, without enterprise software bloat.
+This early-access template is your introduction to the **Theseus Workshop Business Decision Toolbox**—a growing collection of affordable, ready-to-use Excel financial models built for SMB operators who want **maximum value for money without enterprise software bloat**.
 
 ### Most Popular Next Toolkits for Travel Founders & Small Business Owners
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — *Why is cash always tight?* — Map out upcoming cash inflows and vendor commitments under changing operational assumptions before crunches hit.
@@ -417,14 +458,14 @@ This free template is your introduction to the **Theseus Workshop Business Decis
 
 ---
 
-## Questions, Feedback & Community Support
+## Questions, Feedback & Early-Access Roadmap Support
 
-Keep reproducible defects separate from general usage questions and product ideas:
+Your real-world feedback directly shapes the upcoming **$59 full-featured SMB edition**! Keep reproducible defects separate from general usage questions and feature ideas:
 
+- **Share early-access feedback or suggest an improvement:** [Submit a feature idea or workflow request](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml) or [Discuss in Ideas](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
 - **Report a reproducible technical issue:** [Open a bug report](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=bug-report.yml) *(include your Excel version, affected sheet, and steps to reproduce)*.
 - **Ask a usage question:** [Theseus Workshop Community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Suggest an improvement or use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Follow new toolkits & releases:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+- **Follow upcoming updates & releases:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
 
 ### Privacy & Safe Examples
 Do not publish real client, supplier, employee, traveler, booking, or bank information in public GitHub Issues or Discussions. Use synthetic sample rows, column names, and exact error messages instead. For any browser-based demo, avoid entering confidential production data without independently verifying its current privacy and data-handling terms; this README does not claim that browser demo inputs are processed solely on-device or never transmitted.
@@ -433,7 +474,7 @@ Do not publish real client, supplier, employee, traveler, booking, or bank infor
 
 ## About the Creator & License
 
-I build lightweight, plug-and-play **Excel financial models and business decision toolkits** at **Theseus Workshop** for practical operators who want fast, trustworthy commercial answers—without enterprise software bloat. Every workbook answers one core question: *What minimum viable data must be connected so you can make your next financial decision with confidence?*
+I build lightweight, cost-friendly **Excel financial models and business decision toolkits** at **Theseus Workshop** for small and medium business operators who want fast, trustworthy commercial answers—without paying for enterprise software bloat. Every workbook answers one core question: *What minimum viable data must be connected so you can make your next financial decision with confidence?*
 
 - 🏪 **[Explore the Theseus Workshop Storefront & Full Toolkit Library](https://github.com/HyVoid)**
 - ⚖️ **License:** Licensed under the **[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)** — free for commercial use inside your agency. See the `LICENSE` file for full terms.
