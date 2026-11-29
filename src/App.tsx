@@ -31,6 +31,7 @@ import {
 
 // Components & Modals
 import { Sidebar } from './components/Sidebar';
+import { StickyCtaBar } from './components/StickyCtaBar';
 import { BulkCsvModal } from './components/BulkCsvModal';
 import { ResetConfirmModal } from './components/ResetConfirmModal';
 import { BookingDrilldownModal } from './components/BookingDrilldownModal';
@@ -52,7 +53,31 @@ export default function App() {
   const [appState, setAppState] = useState<AppState>(() => loadStateFromStorage());
   const [activeTab, setActiveTab] = useState<ActiveTab>('dashboard');
   const [lastSavedTime, setLastSavedTime] = useState<string>(appState.lastSaved);
-  const [isMobileSidebarOpen, setIsMobileSidebarOpen] = useState(false);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+
+  const tabLabels: Record<ActiveTab, string> = {
+    dashboard: '08 · Executive Dashboard',
+    engine: '07 · Profit Engine',
+    bookings: '02 · Tour Bookings',
+    invoices: '03 · Sales Invoices (AR)',
+    bills: '04 · Supplier Bills (AP)',
+    payments: '05 · Cash Payments',
+    expenses: '06 · Operating OPEX',
+    setup: '01 · Setup & Lists',
+  };
+
+  const formatSavedTime = (isoString: string): string => {
+    if (!isoString) return 'Just now';
+    try {
+      return new Date(isoString).toLocaleTimeString([], {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+      });
+    } catch {
+      return 'Just now';
+    }
+  };
 
   // Modals
   const [isBulkCsvOpen, setIsBulkCsvOpen] = useState(false);
@@ -324,12 +349,12 @@ export default function App() {
   const handleConfirmReset = useCallback(() => {
     const fresh = resetToSampleData();
     setAppState(fresh);
-    showToast('Restored default Balkan B2B dataset (FY 2026).');
+    showToast('Restored default Balkan B2B dataset (FY 2027).');
   }, [showToast]);
 
   return (
-    <div className="min-h-screen flex bg-[#F5F5F2] text-[#1A1A2E]">
-      {/* Left Sidebar Navigation */}
+    <div className="min-h-screen flex flex-col bg-[var(--color-bg)] text-[var(--color-body-text)]">
+      {/* Off-Canvas Sidebar Navigation (Always Hidden by Default) */}
       <Sidebar
         activeTab={activeTab}
         onTabChange={setActiveTab}
@@ -339,39 +364,68 @@ export default function App() {
         onImportBackup={handleImportBackup}
         onOpenBulkCsv={() => setIsBulkCsvOpen(true)}
         onResetData={() => setIsResetConfirmOpen(true)}
-        isOpenMobile={isMobileSidebarOpen}
-        onCloseMobile={() => setIsMobileSidebarOpen(false)}
+        isOpen={isSidebarOpen}
+        onClose={() => setIsSidebarOpen(false)}
       />
 
-      {/* Main Content Area */}
-      <div className="flex-1 flex flex-col min-w-0">
-        {/* Mobile Header (visible only on small screens) */}
-        <header className="lg:hidden h-[56px] bg-white border-b border-[#E8E8E6] px-4 flex items-center justify-between sticky top-0 z-20 shadow-[0_1px_3px_rgba(5,28,44,0.06)]">
-          <button
-            onClick={() => setIsMobileSidebarOpen(true)}
-            className="p-1.5 text-[#051C2C] hover:bg-[#F5F5F2] rounded-md transition-colors"
-          >
-            <Menu className="w-5 h-5" />
-          </button>
+      {/* Top Sticky Utility Header */}
+      <header className="h-[56px] bg-[var(--nav-bg)] border-b border-[var(--nav-border)] sticky top-0 z-30 shadow-[var(--shadow-nav)]">
+        <div className="w-full max-w-[1400px] h-full mx-auto px-4 sm:px-10 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-3 min-w-0">
+            <button
+              type="button"
+              onClick={() => setIsSidebarOpen(true)}
+              aria-label="Open navigation sidebar"
+              title="Open sheets & data tools"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[var(--color-primary)] hover:bg-[var(--color-bg)] border border-[var(--color-border)] transition-colors cursor-pointer shrink-0"
+            >
+              <Menu className="w-4 h-4" />
+              <span className="hidden sm:inline text-xs font-medium">Sheets</span>
+            </button>
 
-          <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-lg bg-[#051C2C] flex items-center justify-center text-white">
-              <Compass className="w-4 h-4 text-white" />
-            </div>
-            <div>
-              <span className="font-heading font-bold text-sm text-[#051C2C] block leading-tight">
-                Theseus Workshop
-              </span>
-              <span className="text-[9px] text-[#888888] block uppercase tracking-wider">
-                B2B Travel Finance
-              </span>
+            <div className="flex items-center gap-2.5 min-w-0">
+              <div className="w-7 h-7 rounded-lg bg-[var(--color-primary)] flex items-center justify-center text-white shrink-0">
+                <Compass className="w-4 h-4 text-white" />
+              </div>
+              <div className="min-w-0">
+                <span className="font-heading font-bold text-[15px] text-[var(--color-primary)] block leading-tight truncate">
+                  Theseus Workshop
+                </span>
+                <span className="text-[10px] text-[var(--color-muted)] block uppercase tracking-wider truncate">
+                  B2B Travel Finance &amp; Order Profit Management
+                </span>
+              </div>
             </div>
           </div>
 
-          <span className="text-[10px] font-mono uppercase px-1.5 py-0.5 rounded bg-[rgba(5,28,44,0.06)] text-[#051C2C] font-semibold">
-            {appState.config.baseCurrency}
-          </span>
-        </header>
+          <div className="flex items-center gap-3 shrink-0">
+            <button
+              type="button"
+              onClick={() => setIsSidebarOpen(true)}
+              className="hidden md:inline-flex items-center px-2.5 py-1 rounded-md bg-[var(--table-header-bg)] text-[11px] font-medium text-[var(--color-primary)] hover:bg-[var(--insight-bg)] hover:text-[var(--color-accent)] transition-colors cursor-pointer"
+            >
+              {tabLabels[activeTab]}
+            </button>
+
+            <div className="hidden sm:flex items-center gap-1.5 text-[11px] text-[var(--color-muted)]">
+              <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-positive)]" />
+              <span>Last saved:</span>
+              <span className="font-mono text-[var(--color-primary)] font-medium">
+                {formatSavedTime(lastSavedTime)}
+              </span>
+            </div>
+
+            <span className="text-[10px] font-mono uppercase px-1.5 py-0.5 rounded bg-[var(--table-header-bg)] text-[var(--color-primary)] font-semibold">
+              {appState.config.baseCurrency}
+            </span>
+          </div>
+        </div>
+      </header>
+
+      {/* Main Content Column */}
+      <div className="flex-1 flex flex-col min-w-0">
+        {/* Low-Presence Sticky Conversion Bar */}
+        <StickyCtaBar />
 
         {/* View Content (max-w-[1400px] centered with 40px left/right padding) */}
         <main className="flex-1 w-full max-w-[1400px] mx-auto px-6 sm:px-10 py-8">

@@ -6,7 +6,7 @@
 import { getInitialData } from '../data/initialData';
 import { AppState } from '../types';
 
-const STORAGE_KEY = 'rt_vacations_balkan_data_v1';
+const STORAGE_KEY = 'rt_vacations_balkan_data_v2_fy2027';
 
 export function loadStateFromStorage(): AppState {
   const initial = getInitialData();

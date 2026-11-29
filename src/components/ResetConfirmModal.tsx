@@ -33,13 +33,13 @@ export const ResetConfirmModal: React.FC<ResetConfirmModalProps> = ({
               Reset to Sample Dataset?
             </h3>
             <p className="text-xs text-[#888888] mt-1 leading-relaxed">
-              This will replace all current bookings, sales invoices, supplier bills, payments, and operating expenses with the default Balkan B2B reference dataset for FY 2026.
+              This will replace all current bookings, sales invoices, supplier bills, payments, and operating expenses with the default Balkan B2B reference dataset for FY 2027.
             </p>
           </div>
         </div>
 
         <div className="p-3 rounded-lg bg-[rgba(34,81,255,0.04)] border-l-[3px] border-[#2251FF] text-xs text-[#051C2C]/80 mb-6">
-          Tip: If you have current custom records, you can click <strong>Export</strong> on the top navigation bar to download a full JSON backup first.
+          Tip: If you have current custom records, open the <strong>Sheets</strong> sidebar menu and click <strong>Export</strong> to download a full JSON backup first.
         </div>
 
         <div className="flex items-center justify-end gap-3">

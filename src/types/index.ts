@@ -43,7 +43,7 @@ export interface SystemConfig {
   dueSoonDays: number; // e.g. 7 days
   roundingTolerance: number; // e.g. 0.01
   referenceDate: string; // YYYY-MM-DD
-  analysisYear: number; // e.g. 2026
+  analysisYear: number; // e.g. 2027
   monthlyRevenueBudget: number; // e.g. 50000
   monthlyProfitTarget: number; // e.g. 10000
   excludedBookingStatus: BookingStatus; // 'Cancelled'
@@ -65,7 +65,7 @@ export interface SystemConfig {
 }
 
 export interface Booking {
-  id: string; // e.g., BK-2026-001
+  id: string; // e.g., BK-2027-001
   bookingDate: string; // YYYY-MM-DD
   tourType: TourType;
   client: string;
@@ -79,7 +79,7 @@ export interface Booking {
 }
 
 export interface SalesInvoice {
-  id: string; // e.g., INV-2026-001
+  id: string; // e.g., INV-2027-001
   bookingId: string;
   invoiceDate: string; // YYYY-MM-DD
   dueDate: string; // YYYY-MM-DD
@@ -90,7 +90,7 @@ export interface SalesInvoice {
 }
 
 export interface SupplierBill {
-  id: string; // e.g., BILL-2026-001
+  id: string; // e.g., BILL-2027-001
   bookingId: string;
   supplier: string;
   category: DirectCostCategory;
@@ -103,7 +103,7 @@ export interface SupplierBill {
 }
 
 export interface PaymentRecord {
-  id: string; // e.g., PMT-2026-001
+  id: string; // e.g., PMT-2027-001
   paymentDate: string; // YYYY-MM-DD
   type: PaymentType;
   docId: string; // Invoice ID or Bill ID
@@ -115,7 +115,7 @@ export interface PaymentRecord {
 }
 
 export interface OperatingExpense {
-  id: string; // e.g., OPEX-2026-001
+  id: string; // e.g., OPEX-2027-001
   expenseDate: string; // YYYY-MM-DD
   category: ExpenseCategory;
   description: string;

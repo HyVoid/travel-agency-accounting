@@ -244,7 +244,7 @@ export const SetupView: React.FC<SetupViewProps> = ({ config, onUpdateConfig }) 
                 value={config.analysisYear}
                 onChange={(e) => {
                   onUpdateConfig({
-                    analysisYear: parseInt(e.target.value, 10) || 2026,
+                    analysisYear: parseInt(e.target.value, 10) || 2027,
                   });
                   triggerSaveNotification();
                 }}
