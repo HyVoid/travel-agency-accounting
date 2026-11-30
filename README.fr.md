@@ -43,7 +43,7 @@ La plupart des ERP voyage d'entreprise obligent les agences légères à payer *
 | **Modèle tarifaire** | **$300–$500 / mois** *(récurrent à vie)* | **$59 en paiement unique** *(licence PME économique)* | **`$0` / Payez ce que vous voulez** *(test en accès anticipé)* |
 | **Étendue des fonctionnalités** | Lourds modules d'entreprise que vous utilisez rarement | Trousse PME complète et simplifiée | Moteur principal complet à 8 onglets + mises à jour continues |
 | **Configuration et courbe d'apprentissage** | Des semaines de formation et de configuration informatique | Moins de 10 minutes dans un Microsoft Excel familier | Moins de 10 minutes + jeu de données de démonstration réaliste |
-| **Verrouillage caché / macros** | Dépendance au fournisseur et frais par poste | `.xlsx` 100 % hors ligne, zéro macro VBA | `.xlsx` 100 % hors ligne, zéro macro VBA |
+| **Verrouillage caché / macros** | Dépendance au fournisseur et frais par poste | `.xlsx` 100% hors ligne, zéro macro VBA | `.xlsx` 100% hors ligne, zéro macro VBA |
 | **Votre voix dans le produit** | Feuille de route d'entreprise uniquement | Façonné par de vrais dirigeants de petites agences | **Contribution directe — vos retours pilotent les mises à jour** |
 
 ---
@@ -76,7 +76,7 @@ Conçu pour les PME soucieuses de leurs coûts qui veulent des outils simples et
 | Votre problème quotidien | Module intégré | Ce qui se passe automatiquement pour vous |
 | :--- | :--- | :--- |
 | **« Nous avons vendu €15,000, mais avons-nous réellement gardé du bénéfice ? »** | **Calcul analytique des coûts de voyage et du bénéfice par PAX** | Relie chaque facture d'hôtel, de bus, de guide, de repas et de billet à un seul `Booking ID` pour calculer automatiquement le **bénéfice brut de la réservation**, la **marge brute (%)** et le **bénéfice par PAX** exacts. |
-| **« Cette agence étrangère a-t-elle viré l'acompte de 30 % ou le solde ? »** | **Créances clients B2B (AR) et suivi de l'ancienneté** | Enregistre les acomptes partiels et les virements fractionnés au regard de chaque `Invoice ID` sans écraser l'historique, en signalant automatiquement les **soldes B2B en retard**. |
+| **« Cette agence étrangère a-t-elle viré l'acompte de 30% ou le solde ? »** | **Créances clients B2B (AR) et suivi de l'ancienneté** | Enregistre les acomptes partiels et les virements fractionnés au regard de chaque `Invoice ID` sans écraser l'historique, en signalant automatiquement les **soldes B2B en retard**. |
 | **« Attendez — le prépaiement de l'hôtel est dû ce vendredi ?! »** | **Dettes fournisseurs (AP) et registre d'alertes d'échéance** | Rattache les factures fournisseurs et les prépaiements partiels à chaque voyage, en mettant en évidence les **échéances fournisseurs à venir** et les montants restants dus. |
 | **« Nos voyages sont rentables, alors pourquoi le solde bancaire est-il bas ? »** | **Rapprochement entre flux de trésorerie réel et bénéfice sur papier** | Sépare les ventes facturées des mouvements bancaires réels — en comparant la **liquidité encaissée** aux **factures fournisseurs payées** et aux **frais de bureau payés**. |
 | **« Les frais de bureau grignotent-ils discrètement toutes nos marges sur les voyages ? »** | **Tableau de bord du bénéfice d'exploitation et des frais généraux de l'agence** | Déduit les frais généraux mensuels fixes (loyer, paie, salons professionnels, frais bancaires) du bénéfice brut total des voyages pour révéler le véritable **bénéfice d'exploitation**. |
@@ -96,7 +96,7 @@ Pourquoi un seul chiffre de « bénéfice » ne suffit-il pas à gérer une agen
 | **Acompte client encaissé** | **€4,000** | **Solde client impayé (AR)** | $8{,}000 - 4{,}000$ | **€4,000** |
 | **Prépaiement fournisseur versé** | **€3,100** | **Factures fournisseurs impayées (AP)** | $6{,}200 - 3{,}100$ | **€3,100** |
 
-**Ce que vous voyez en 5 secondes :** le voyage a dégagé une saine **marge brute de 22.5 % (€1,800)**, *mais* vous attendez encore **€4,000** de l'acheteur étranger tout en devant **€3,100** aux hôtels et autocars locaux. Au lieu de deviner d'après votre solde bancaire, vous savez immédiatement qu'il faut recouvrer le virement client restant avant les dernières échéances fournisseurs.
+**Ce que vous voyez en 5 secondes :** le voyage a dégagé une saine **marge brute de 22.5% (€1,800)**, *mais* vous attendez encore **€4,000** de l'acheteur étranger tout en devant **€3,100** aux hôtels et autocars locaux. Au lieu de deviner d'après votre solde bancaire, vous savez immédiatement qu'il faut recouvrer le virement client restant avant les dernières échéances fournisseurs.
 
 ---
 
@@ -124,7 +124,7 @@ Que vous développiez un DMC réceptif ou que vous nettoyiez des années de tabl
 ### Décisions concrètes que vous pouvez prendre immédiatement
 - **Anticipez les crises de trésorerie de haute saison :** filtrez les acomptes clients B2B en retard 30 jours avant l'échéance des prépaiements des chambres d'hôtel d'été — pour encaisser *avant* de payer les fournisseurs.
 - **Verrouillez les marges des voyages multidevise :** vendez un voyage en groupe de 10 jours dans plusieurs pays à un grossiste américain en `USD`, tout en payant les hôtels et autocars locaux en `EUR` et en devise locale — suivez les 14 factures fournisseurs sous un seul `Booking ID` pour vérifier votre marge cible exacte.
-- **Auditez les acheteurs grossistes en fin d'année :** constatez rapidement que le *partenaire A* a généré €150,000 de ventes avec une marge de 8 % et des paiements en retard de 60 jours, tandis que le *partenaire B* a apporté €80,000 avec une marge de 24 % payée d'avance — autant de chiffres concrets pour renégocier les tarifs de la prochaine saison.
+- **Auditez les acheteurs grossistes en fin d'année :** constatez rapidement que le *partenaire A* a généré €150,000 de ventes avec une marge de 8% et des paiements en retard de 60 jours, tandis que le *partenaire B* a apporté €80,000 avec une marge de 24% payée d'avance — autant de chiffres concrets pour renégocier les tarifs de la prochaine saison.
 - **Connaissez votre seuil de rentabilité mensuel en PAX :** comparez le bénéfice brut mensuel des voyages aux frais généraux fixes du bureau (loyer, paie, frais GDS, salons professionnels) pour savoir exactement combien de passagers payants (`PAX`) vous devez accueillir chaque mois pour rester rentable.
 
 > **Avis de compatibilité et de périmètre de l'accès anticipé (à lire avant de télécharger) :**
@@ -146,11 +146,11 @@ $$
 
 Ce classeur préserve **trois frontières financières strictes** — séparant le *chiffre d'affaires facturé de la liquidité encaissée*, le *bénéfice brut de la réservation du bénéfice d'exploitation*, et le *bénéfice comptable du règlement bancaire* — pour vous protéger de six pièges classiques du tourisme :
 
-1. **L'« illusion du chiffre d'affaires » (ventes élevées $\neq$ bénéfice élevé) :** vendre un voyage de 25 PAX pour €15,000 semble énorme — jusqu'à ce que €13,200 de factures d'hôtel, bus, guide, repas et billets ne laissent que €1,800 (12 %) avant le loyer du bureau. **Correctif intégré :** le *calcul analytique par réservation* rattache chaque facture fournisseur à un `Booking ID` ($\text{Bénéfice brut de la réservation} = \text{Chiffre d'affaires} - \text{Coûts directs de la réservation}$).
-2. **Le piège de la « faillite rentable » (le bénéfice sur papier ne paie pas les hôtels) :** un acheteur étranger verse un acompte de 20 % (€3,000) et règle le solde *après* le voyage, tandis que les hôtels locaux exigent un prépaiement de 100 % (€10,500) 14 jours avant l'arrivée — drainant **€7,500** de votre compte dès maintenant. **Correctif intégré :** le *reporting parallèle du compte de résultat en accrual et des flux de trésorerie* ($\text{Flux de trésorerie net mensuel} = \text{Encaissements clients} - \text{Paiements fournisseurs} - \text{Dépenses d'exploitation payées}$).
+1. **L'« illusion du chiffre d'affaires » (ventes élevées $\neq$ bénéfice élevé) :** vendre un voyage de 25 PAX pour €15,000 semble énorme — jusqu'à ce que €13,200 de factures d'hôtel, bus, guide, repas et billets ne laissent que €1,800 (12%) avant le loyer du bureau. **Correctif intégré :** le *calcul analytique par réservation* rattache chaque facture fournisseur à un `Booking ID` ($\text{Bénéfice brut de la réservation} = \text{Chiffre d'affaires} - \text{Coûts directs de la réservation}$).
+2. **Le piège de la « faillite rentable » (le bénéfice sur papier ne paie pas les hôtels) :** un acheteur étranger verse un acompte de 20% (€3,000) et règle le solde *après* le voyage, tandis que les hôtels locaux exigent un prépaiement de 100% (€10,500) 14 jours avant l'arrivée — drainant **€7,500** de votre compte dès maintenant. **Correctif intégré :** le *reporting parallèle du compte de résultat en accrual et des flux de trésorerie* ($\text{Flux de trésorerie net mensuel} = \text{Encaissements clients} - \text{Paiements fournisseurs} - \text{Dépenses d'exploitation payées}$).
 3. **L'erreur de « distorsion du calendrier » :** mélanger les acomptes de janvier, les prépaiements d'hôtels de mai, les dates de voyage d'août et les virements finaux de septembre masque quelles saisons rapportent réellement de l'argent. **Correctif intégré :** l'*attribution à double chronologie* ancre le compte de résultat des voyages sur le **mois de voyage** tout en suivant la **trésorerie** aux dates réelles de règlement bancaire.
 4. **Le chaos de l'« écrasement des paiements partiels » :** écraser une cellule de facture de `€10,000` en `€6,000` après un virement partiel détruit votre piste d'audit lors de litiges sur les frais bancaires. **Correctif intégré :** un *registre des paiements en ajout permanent* conserve les enregistrements d'origine des factures et calcule automatiquement les soldes restants et l'ancienneté.
-5. **La « fuite FX silencieuse » (perte de marge de 2 %–5 %) :** établir des devis en `USD`, encaisser en `EUR` et payer les fournisseurs locaux en devise locale avec des calculs mentaux approximatifs érode discrètement le bénéfice net. **Correctif intégré :** la *normalisation FX au niveau de la transaction* avec **taux de change historiques verrouillés manuellement** en option, pour que les anciens rapports ne se modifient jamais de façon inattendue.
+5. **La « fuite FX silencieuse » (perte de marge de 2%–5%) :** établir des devis en `USD`, encaisser en `EUR` et payer les fournisseurs locaux en devise locale avec des calculs mentaux approximatifs érode discrètement le bénéfice net. **Correctif intégré :** la *normalisation FX au niveau de la transaction* avec **taux de change historiques verrouillés manuellement** en option, pour que les anciens rapports ne se modifient jamais de façon inattendue.
 6. **L'« angle mort des frais généraux et le mirage du meilleur acheteur » :** mélanger loyer et paie dans les coûts des voyages — ou louer les acheteurs grossistes à fort volume qui paient tard — fausse les décisions de tarification. **Correctif intégré :** un registre dédié des **dépenses d'exploitation** ($\text{Bénéfice d'exploitation} = \text{Bénéfice brut total des réservations} - \text{Dépenses d'exploitation}$) plus des classements côte à côte **chiffre d'affaires, marge et AR en retard** par destination, acheteur et commercial.
 
 ---
@@ -241,7 +241,7 @@ La plupart des colonnes de calcul utilisent des formules natives Excel **Dynamic
 
 | # | Champ du registre / zone de contrôle | Règle de validation | Comportement du diagnostic automatisé |
 | :--- | :--- | :--- | :--- |
-| 1 | `Booking ID` (registre maître) | Doit être unique à 100 % dans `02_Booking_Register`. | Déclenche immédiatement une alerte `Duplicate ID` dans la colonne `N`. |
+| 1 | `Booking ID` (registre maître) | Doit être unique à 100% dans `02_Booking_Register`. | Déclenche immédiatement une alerte `Duplicate ID` dans la colonne `N`. |
 | 2 | `Booking Status` | États standardisés (`Confirmed`, `Completed`, `Cancelled`). | Appliqué via une validation par liste déroulante liée aux paramètres ; l'état exclu est filtré. |
 | 3 | `Travel Start & End Dates` | Dates calendaires chronologiquement valides. | Signale les formats invalides ou les durées de voyage inversées. |
 | 4 | `Passenger Count (PAX)` | Entier positif représentant les voyageurs payants. | Bloque les saisies négatives ou non numériques. |
@@ -285,7 +285,7 @@ La plupart des colonnes de calcul utilisent des formules natives Excel **Dynamic
 - **Unicité des identifiants :** la vérification automatique des doublons s'exécute explicitement sur `Booking ID`. Maintenez des identifiants uniques et séquentiels pour `Invoice ID`, `Supplier Bill ID`, `Payment ID` et `Expense ID`.
 - **Gains/pertes FX :** les gains et pertes de change réalisés ou latents ne sont pas comptabilisés séparément ; les soldes AR/AP sont rapportés au taux de change effectif de chaque document parent. Des taux FX de gestion statiques sont utilisés (aucun flux API en direct) pour un reporting stable et auditable.
 - **Trop-payés et virements multi-factures :** les trop-payés sont signalés plutôt qu'auto-répartis entre les factures. Si un virement couvre plusieurs factures, saisissez des lignes d'affectation distinctes avec un suffixe de référence commun (par exemple `PMT-2026-050-A`, `PMT-2026-050-B`).
-- **Indicateur de risque de crédit client :** utilise un référentiel opérationnel de taux de recouvrement (**seuil de recouvrement de 50 %** par défaut) en complément des soldes impayés — c'est une alerte de gestion rapide, et non une note formelle d'un bureau de crédit.
+- **Indicateur de risque de crédit client :** utilise un référentiel opérationnel de taux de recouvrement (**seuil de recouvrement de 50%** par défaut) en complément des soldes impayés — c'est une alerte de gestion rapide, et non une note formelle d'un bureau de crédit.
 - **Exhaustivité attendue des factures :** le moteur de diagnostic signale les réservations avec *zéro* facture fournisseur enregistrée, mais ne peut pas savoir de façon autonome si une facture supplémentaire n'est pas encore arrivée.
 
 </details>
@@ -386,7 +386,7 @@ Utilisez le calcul analytique des coûts par réservation : attribuez un <code>B
 <details>
 <summary><strong>Pourquoi mon agence de voyages est-elle rentable sur le papier mais à court de liquidités en banque ?</strong></summary>
 <br>
-Des décalages de calendrier entre les <strong>comptes clients (AR)</strong> et les <strong>comptes fournisseurs (AP)</strong>. Les partenaires B2B étrangers versent souvent un acompte de 20 %–30 % d'avance et règlent le solde après la fin du voyage, tandis que les hôtels et transporteurs locaux exigent un prépaiement de 50 %–100 % avant l'arrivée. Séparer les encaissements réels du chiffre d'affaires facturé vous permet de repérer les déficits de liquidité de haute saison plusieurs semaines à l'avance.
+Des décalages de calendrier entre les <strong>comptes clients (AR)</strong> et les <strong>comptes fournisseurs (AP)</strong>. Les partenaires B2B étrangers versent souvent un acompte de 20%–30% d'avance et règlent le solde après la fin du voyage, tandis que les hôtels et transporteurs locaux exigent un prépaiement de 50%–100% avant l'arrivée. Séparer les encaissements réels du chiffre d'affaires facturé vous permet de repérer les déficits de liquidité de haute saison plusieurs semaines à l'avance.
 </details>
 
 <details>
