@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # Free B2B Travel Agency Accounting Excel Template (.xlsx) & Tour Operator Profit Calculator — DMC Financial Tracker
 
 **Early-Access v1.0 · Free Edition Forever (`$0` / PWYW) + Upcoming Pro Edition (`$59` One-Time)** · **Microsoft 365 & Excel 2021+** · **Zero Macros** · **Multi-Currency FX** · **21 Built-In Audit Checks**
