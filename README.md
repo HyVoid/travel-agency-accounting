@@ -20,7 +20,7 @@ At **Theseus Workshop**, we turn specialist industry knowledge into simple, plug
 >
 > * 📥 [**Get the Early-Access Excel Workbook (.xlsx) — Free / Pay What You Want**](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template) — *Permanent offline Microsoft Excel workbook (zero macros, up to 2,000 rows per ledger). Enter `$0` to use the full core decision engine for free, or chip in any amount to support continuous updates.*
 >
-> * 🌐 [**Try the Free Interactive Browser Calculator (Zero Install)**](https://hyvoid.github.io/travel-agency-accounting-excel-template/) — *Test-drive tour costing, partial B2B deposits, and cash flow simulations live in your browser before downloading.*
+> * 🌐 [**Try the Free Interactive Browser Calculator (Zero Install)**](https://hyvoid.github.io/travel-agency-accounting/) — *Test-drive tour costing, partial B2B deposits, and cash flow simulations live in your browser before downloading.*
 >
 > * 💬 [**Prefer a Free Google Sheets Copy?** Leave your email + repo name (`travel-agency-accounting-excel-template`) in GitHub Discussions for a free download link within 24 hours](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — *Inspect the 8-tab layout and dashboard visuals first.* *(Note: Google Sheets preview displays `#NAME?` warnings on native Excel Dynamic Array formulas—download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
 >
@@ -111,7 +111,7 @@ Designed for hands-on operators who want fast, satisfying wins today—not a 3-w
 
 1. **Set Your Currency & Target Margin (2 Minutes):** Open `01_Setup_Lists` to pick your base currency (e.g., `EUR`, `USD`, `GBP`, `BAM`, or any local currency), enter reference FX rates, and set your target gross margin (%) and overdue warning days.
 
-   * 👉 [**Try Step 1 Live in the Free Browser Sandbox**](https://hyvoid.github.io/travel-agency-accounting-excel-template/)
+   * 👉 [**Try Step 1 Live in the Free Browser Sandbox**](https://hyvoid.github.io/travel-agency-accounting/)
 
 2. **Log Bookings, Invoices & Supplier Bills as They Happen:** Assign each confirmed FIT or Group trip one unique `Booking ID`. Log customer invoices and incoming hotel/bus/guide bills under that same `Booking ID`. When a partial deposit or supplier wire hits the bank, add one dated row in `05_Payment_Register`—never overwrite original numbers.
 
@@ -402,7 +402,7 @@ Get specialist-grade financial clarity in minutes—free forever for your core b
 
 * 📥 [**Download the Excel Template (.xlsx) — Free Forever / Pay What You Want**](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)
 
-* 🌐 [**Test-Drive the Free Interactive Browser Calculator**](https://hyvoid.github.io/travel-agency-accounting-excel-template/)
+* 🌐 [**Test-Drive the Free Interactive Browser Calculator**](https://hyvoid.github.io/travel-agency-accounting/)
 
 * 💡 [**Share Early-Access Feedback or Suggest a Convenience Feature**](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml)
 
