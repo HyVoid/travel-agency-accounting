@@ -22,7 +22,7 @@ At **Theseus Workshop**, we turn specialist industry knowledge into simple, plug
 >
 > * 🌐 [**Try the Free Interactive Browser Calculator (Zero Install)**](https://hyvoid.github.io/travel-agency-accounting-excel-template/) — *Test-drive tour costing, partial B2B deposits, and cash flow simulations live in your browser before downloading.*
 >
-> * 👀 [**Preview the Sheet Layout on Google Sheets**](https://docs.google.com/spreadsheets/d/1mw_ZDLTIghSTBlDHtM6BWmzYjaBq_Xpt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true) — *Inspect the 8-tab layout and dashboard visuals first.* *(Note: Google Sheets preview displays `#NAME?` warnings on native Excel Dynamic Array formulas—download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
+> * 💬 [**Prefer a Free Google Sheets Copy?** Leave your email + repo name (`travel-agency-accounting-excel-template`) in GitHub Discussions for a free download link within 24 hours](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — *Inspect the 8-tab layout and dashboard visuals first.* *(Note: Google Sheets preview displays `#NAME?` warnings on native Excel Dynamic Array formulas—download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
 >
 > * 💬 [**Shape Upcoming Updates — Share Early Feedback or Request a Convenience Feature**](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml) — *Tell us what felt smooth, what slowed you down, or what Pro convenience feature would save you hours every week.*
 
