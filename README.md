@@ -4,7 +4,7 @@
 
 Running a fully booked tour calendar while your bank balance still feels tight is one of the most common operational bottlenecks in B2B travel. This **B2B Travel Agency Accounting Excel Template (`.xlsx`)** gives **small and medium travel agencies**, **inbound tour operators**, and **growing DMCs** a structured management-accounting workbook in native Microsoft Excel—combining **per-tour job costing**, **profit per passenger (`PAX`)**, **split B2B customer receivables (AR)**, **local hotel & coach payables (AP)**, **multi-currency FX normalization**, and **real bank cash flow** in one offline file.
 
-Instead of relying on fragile ad-hoc spreadsheets or recurring `\$300–\$500/month` travel ERP subscriptions, you log bookings, invoices, supplier bills, and bank movements in a clean **4-layer, 8-worksheet** model and review tour profitability alongside real cash flow in under 10 minutes a week. Pre-loaded with a realistic sample DMC dataset (**RT Vacations Balkan**) so you can inspect working dashboards immediately, then clear the sample rows and use it for any destination or currency worldwide (`EUR`, `USD`, `GBP`, `AUD`, `CAD`, `BAM`, etc.).
+Instead of relying on fragile ad-hoc spreadsheets or recurring `\$300–\$500/month` travel ERP subscriptions, you log bookings, invoices, supplier bills, and bank movements in a clean **4-layer, 8-worksheet** model and review tour profitability alongside real cash flow in under 10 minutes a week. Pre-loaded with a realistic sample DMC dataset (**Theseusworkshop vacation**) so you can inspect working dashboards immediately, then clear the sample rows and use it for any destination or currency worldwide (`EUR`, `USD`, `GBP`, `AUD`, `CAD`, `BAM`, etc.).
 
 > **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/travel-agency-accounting/) — Explore a representative tour costing, partial B2B deposit, and cash-gap scenario in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full multi-booking ledger, FX locking, audit engine, or reporting capabilities of the Excel workbook.
 >
@@ -28,7 +28,7 @@ Both Excel editions are built on the same **4-layer, 8-worksheet** calculation e
 | **Dual-Timeline Tour P&L vs. Real Bank Cash Flow + SG&A** | Simplified cash-gap illustration | Included (`06_Operating_Expenses` + `08_Financial_Dashboard`) | Included + planned short-term cash-gap alerts & multi-period/seasonal comparisons |
 | **21 Built-In Automated Audit & Validation Checks** | — | Included | Included |
 | **Onboarding & Daily Convenience Helpers** | Guided browser inputs | Manual sample-row clearing | Planned onboarding helpers, one-step cleanup templates & data-entry shortcuts |
-| **Bundled Sample Data** | Pre-populated illustrative scenario | **RT Vacations Balkan** realistic DMC dataset | **RT Vacations Balkan** dataset + planned template presets |
+| **Bundled Sample Data** | Pre-populated illustrative scenario | **Theseusworkshop vacation** realistic DMC dataset | **Theseusworkshop vacation** dataset + planned template presets |
 | **Commercial Offer & Access** | Free browser trial (zero install) | `$0` / Pay What You Want — Free forever (Gumroad) | Planned `$59` one-time optional upgrade (same Gumroad page) |
 
 ### Access & Delivery Channels
