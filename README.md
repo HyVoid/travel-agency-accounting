@@ -8,7 +8,7 @@ Instead of relying on fragile ad-hoc spreadsheets or recurring `\$300–\$500/mo
 
 > **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/travel-agency-accounting/) — Explore a representative tour costing, partial B2B deposit, and cash-gap scenario in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full multi-booking ledger, FX locking, audit engine, or reporting capabilities of the Excel workbook.
 >
-> **Use the Excel workbench:** [Get the Excel Workbook (.xlsx) on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template) — Download the **Permanent Free Core Edition** (`$0` / Pay What You Want, Early-Access v1.0) today. When the optional **Pro Edition** launches, both editions will live side by side on this same page.
+> **Use the Excel workbench:** [Get the Excel Workbook (.xlsx) on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting) — Download the **Permanent Free Core Edition** (`$0` / Pay What You Want, Early-Access v1.0) today. When the optional **Pro Edition** launches, both editions will live side by side on this same page.
 
 ---
 
@@ -33,9 +33,9 @@ Both Excel editions are built on the same **4-layer, 8-worksheet** calculation e
 
 ### Access & Delivery Channels
 
-- **Primary Excel Download (Free Core Live Now / Planned Pro on Same Page):** [Download the `.xlsx` Workbook on Gumroad](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template) — Enter `$0` for permanent access to the Free Core Edition, or pay what you want to support continuous updates.
+- **Primary Excel Download (Free Core Live Now / Planned Pro on Same Page):** [Download the `.xlsx` Workbook on Gumroad](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting) — Enter `$0` for permanent access to the Free Core Edition, or pay what you want to support continuous updates.
 - **Interactive Browser Trial (Limited Walkthrough):** [Try the Browser Workflow Demo](https://hyvoid.github.io/travel-agency-accounting/) — Test-drive single-tour costing, partial deposit timing, and cash-gap logic before downloading.
-- **Alternative Preview Route (Google Sheets Copy Request):** [Request a free Google Sheets copy via GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — Leave your email and repository name (`travel-agency-accounting-excel-template`) to inspect the 8-tab layout first. *(Delivery/preview route only—not a separate edition. Google Sheets displays `#NAME?` warnings on native Excel Dynamic Array formulas; download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
+- **Alternative Preview Route (Google Sheets Copy Request):** [Request a free Google Sheets copy via GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — Leave your email and repository name (`travel-agency-accounting`) to inspect the 8-tab layout first. *(Delivery/preview route only—not a separate edition. Google Sheets displays `#NAME?` warnings on native Excel Dynamic Array formulas; download the `.xlsx` file and open it in Microsoft Excel for full automated calculations.)*
 
 > **Compatibility & Scope Notice (Please Read Before Downloading):**
 > - **Software Required:** Requires **Microsoft 365, Excel 2021+, Excel 2024, or Microsoft Excel for the Web**. Uses native Dynamic Array formulas (`XLOOKUP`, `FILTER`, `LET`, `UNIQUE`, `SORT`, `SUMIFS`) with **zero VBA macros**. *Not compatible with Google Sheets, Apple Numbers, or legacy Excel 2016/2019.*
@@ -375,8 +375,8 @@ Most calculation columns use native Excel **Dynamic Array** formulas (`XLOOKUP`,
 This product is maintained and improved through practical use and operator feedback across both the **Free Core Edition** and the **Planned Pro Edition**. If you use the workbook, you can ask questions, suggest workflow improvements, report issues, or follow updates through the links below:
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas & improvements:** [Suggest an improvement in Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas) or [submit a feature/workflow request](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=toolkit-request.yml)
-- **Report a bug or issue:** [Open the bug report form](https://github.com/HyVoid/travel-agency-accounting-excel-template/issues/new?template=bug-report.yml) *(include your Excel version, affected sheet, and steps to reproduce)*
+- **Ideas & improvements:** [Suggest an improvement in Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas) or [submit a feature/workflow request](https://github.com/HyVoid/travel-agency-accounting/issues/new?template=toolkit-request.yml)
+- **Report a bug or issue:** [Open the bug report form](https://github.com/HyVoid/travel-agency-accounting/issues/new?template=bug-report.yml) *(include your Excel version, affected sheet, and steps to reproduce)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy reminder: Share anonymized or synthetic sample data only. Do not publish real client, overseas buyer, local hotel/supplier, employee, traveler (`PAX`), booking, or bank account information in public GitHub Issues or Discussions. For the browser trial demo, avoid entering confidential production data without independently verifying its current privacy and data-handling terms; this README does not claim that browser demo inputs are processed solely on-device or never transmitted.*
@@ -389,7 +389,7 @@ This product is maintained and improved through practical use and operator feedb
 
 Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-- **Get this tool:** [B2B Travel Agency Accounting Excel Template on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting-excel-template)
+- **Get this tool:** [B2B Travel Agency Accounting Excel Template on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting)
 - **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
 ### Companion Tools
