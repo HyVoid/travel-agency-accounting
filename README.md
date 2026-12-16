@@ -434,7 +434,7 @@ Related workbooks that support adjacent financial decisions for travel agency fo
 - [**Multi-Currency-Trade-Financial-Analyzer**](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer) — Measure true multi-currency profitability across cross-border operations after foreign-exchange rate shifts.
 - [**Personal-Business-Dual-Track-Budget-Manager**](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager) — Cleanly separate founder personal drawings from company operating cash for disciplined small-agency cash management.
 - [**freight-forwarder-job-costing-excel**](https://github.com/HyVoid/freight-forwarder-job-costing-excel) — Apply booking-level multi-currency job costing to ancillary freight, charter, or cross-border logistics operations.
-- [**3-statement-financial-model-excel**](https://github.com/HyVoid/3-statement-financial-model-excel) — Project integrated income statement, balance sheet, and cash flow statements when planning annual agency growth or financing.
+- [**3-statement-financial-forecast**](https://github.com/HyVoid/3-statement-financial-forecast) — Project integrated income statement, balance sheet, and cash flow statements when planning annual agency growth or financing.
 
 ---
 
