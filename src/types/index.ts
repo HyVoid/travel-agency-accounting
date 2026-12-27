@@ -107,7 +107,7 @@ export interface PaymentRecord {
   paymentDate: string; // YYYY-MM-DD
   type: PaymentType;
   docId: string; // Invoice ID or Bill ID
-  method: string; // e.g. UniCredit EUR, Raiffeisen BAM, Cash
+  method: string; // e.g. Bank Transfer — EUR, Bank Transfer — BAM, Cash
   currency: CurrencyCode;
   originalAmount: number;
   lockedFxRate?: number | null;
