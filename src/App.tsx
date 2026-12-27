@@ -1,5 +1,5 @@
 /**
- * Theseus Vacations workshop - B2B Travel Finance & Order Profit Management System
+ * Theseus Vacations Workshop - B2B Travel Finance & Order Profit Management Demo
  * Main SaaS Application Entry Point (Sidebar Layout)
  */
 
@@ -349,7 +349,7 @@ export default function App() {
   const handleConfirmReset = useCallback(() => {
     const fresh = resetToSampleData();
     setAppState(fresh);
-    showToast('Restored default Balkan B2B dataset (FY 2027).');
+    showToast('Restored Theseus Vacations Workshop sample dataset (FY 2027).');
   }, [showToast]);
 
   return (
