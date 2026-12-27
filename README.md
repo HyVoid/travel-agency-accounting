@@ -4,11 +4,13 @@
 
 Running a fully booked tour calendar while your bank balance still feels tight is one of the most common operational bottlenecks in B2B travel. This **B2B Travel Agency Accounting Excel Template (`.xlsx`)** gives **small and medium travel agencies**, **inbound tour operators**, and **growing DMCs** a structured management-accounting workbook in native Microsoft Excel—combining **per-tour job costing**, **profit per passenger (`PAX`)**, **split B2B customer receivables (AR)**, **local hotel & coach payables (AP)**, **multi-currency FX normalization**, and **real bank cash flow** in one offline package.
 
-Instead of relying on fragile ad-hoc spreadsheets or recurring `$300–$500/month` travel ERP subscriptions, you log bookings, invoices, supplier bills, and bank movements in a clean **4-layer, 8-worksheet** model (`Thesesus Vacations `) configured to recalculate fully on open and align annual KPIs, monthly tables, and partner rankings to the exact same analysis year. Your package also includes a **separate paste-ready Sample Data Pack workbook** containing realistic multi-currency DMC scenarios, deliberate error-trap rows, expected benchmark results, and hands-on test recipes—so you can verify every alert and dashboard calculation before clearing the sample data for your own destination and currency (`EUR`, `USD`, `GBP`, `JPY`, `AUD`, `CAD`, `BAM`, etc.).
+Instead of relying on fragile ad-hoc spreadsheets or recurring `$300–$500/month` travel ERP subscriptions, you log bookings, invoices, supplier bills, and bank movements in a clean **4-layer, 8-worksheet** model (`Theseus Vacations Workshop`) configured to recalculate fully on open and align annual KPIs, monthly tables, and partner rankings to the exact same analysis year. Your package also includes a **separate paste-ready Sample Data Pack workbook** containing realistic multi-currency DMC scenarios, deliberate error-trap rows, expected benchmark results, and hands-on test recipes—so you can verify every alert and dashboard calculation before clearing the sample data for your own destination and currency (`EUR`, `USD`, `GBP`, `JPY`, `AUD`, `CAD`, `BAM`, etc.).
 
+
+> **Demonstration data:** Theseus Vacations Workshop is a fictional sample operator. All customer, supplier, and sales-representative names in the browser demo and sample data are fictional placeholders; any resemblance to actual businesses or people is coincidental. Real place names are used only to make itinerary examples concrete.
 > **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/travel-agency-accounting/) — Explore a representative tour costing, partial B2B deposit, and cash-gap scenario in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full multi-booking ledger, year-aligned ranking engine, FX locking, 21 audit checks, or Sample Data Pack included in the Excel package.
 >
-> **Use the Excel workbench:** [Get the Excel Workbook Package (.xlsx) on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting) — Obtain the complete 8-sheet offline Excel workbook plus the companion paste-ready Sample Data Pack and validation testing workbook.
+> **Use the Excel workbench:** [Get the Excel Workbook Package (.xlsx) on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting) — Obtain the complete 8-sheet offline Excel workbook plus the companion paste-ready Sample Data Pack and validation testing workbook.
 
 ---
 
@@ -29,7 +31,7 @@ The browser trial and the Excel workbook package are built around the same tour-
 | **Dual-Timeline Tour P&L vs. Real Bank Cash Flow + SG&A** | Simplified cash-gap illustration | Included (`06_Operating_Expenses` + `08_Financial_Dashboard` covering budget attainment, operating profit/loss, cash flow, and client credit ratings) |
 | **21 Built-In Automated Audit & Validation Checks** | — | Included (duplicate ID, invalid booking/document links, currency mismatch, completeness & margin alerts) |
 | **Bundled Sample Data & Verification Suite** | Pre-populated single-tour browser scenario | Baseline sample data pre-loaded in the main workbook **plus** a separate **Sample Data Pack workbook** (27 bookings, 45 invoices, 67 supplier bills, 96 payments, 39 expenses, 8 deliberate trap rows, `Scenario Map`, `Expected Results`, and `Test Recipes`) |
-| **Access Route** | [Open Browser Trial](https://hyvoid.github.io/travel-agency-accounting/) | [Get the Excel Workbook Package on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting) |
+| **Access Route** | [Open Browser Trial](https://hyvoid.github.io/travel-agency-accounting/) | [Get the Excel Workbook Package on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting) |
 
 > **Compatibility & Scope Notice (Please Read Before Downloading):**
 > - **Software Required:** Requires **Microsoft 365, Excel 2021+, Excel 2024, or Microsoft Excel for the Web**. Uses native Dynamic Array formulas (`XLOOKUP`, `FILTER`, `LET`, `UNIQUE`, `SORT`, `SUMIFS`) with **zero VBA macros**. *Not compatible with Google Sheets, Apple Numbers, or legacy Excel 2016/2019.*
@@ -180,7 +182,7 @@ Expand any section below to inspect the workbook architecture, Sample Data Pack 
 
 The Excel Workbook Package contains **two `.xlsx` files**:
 
-1. **Main Operational Workbook (`Thesesus Vacations Balkan`):** The 4-layer, 8-worksheet management accounting model (`66` structured input fields feeding `77` automated output fields across `rows 5–2000` per ledger, expandable anytime). Configured to **recalculate fully whenever opened** and delivered pre-loaded with the baseline sample dataset.
+1. **Main Operational Workbook (`Theseus Vacations Workshop`):** The 4-layer, 8-worksheet management accounting model (`66` structured input fields feeding `77` automated output fields across `rows 5–2000` per ledger, expandable anytime). Configured to **recalculate fully whenever opened** and delivered pre-loaded with the baseline sample dataset.
 2. **Sample Data Pack (Separate `.xlsx` Workbook):** A paste-ready testing, demo, and onboarding dataset designed to match the main workbook's exact input layout (`02`–`06` plus master-data list `01_Setup_Lists!K5:R17`).
 
 *(The GitHub Pages Browser Trial is a standalone lightweight web illustration and does not run this 8-sheet Excel engine.)*
@@ -423,7 +425,7 @@ This product is maintained and improved through practical use and operator feedb
 
 Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-- **Get this tool:** [B2B Travel Agency Accounting Excel Template on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting)
+- **Get this tool:** [B2B Travel Agency Accounting Excel Template on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting)
 - **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
 ### Companion Tools
@@ -442,7 +444,7 @@ Related workbooks that support adjacent financial decisions for travel agency fo
 
 The documentation and repository assets hosted in this GitHub repository are licensed under the [**Apache License 2.0**](https://www.apache.org/licenses/LICENSE-2.0). See the `LICENSE` file in this repository for the complete license text.
 
-*Scope note: The commercial Excel Workbook Package (including the main `.xlsx` workbook and the companion Sample Data Pack) distributed via Theseus Workshop is provided under the commercial access and usage terms specified on its [product page](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=travel-agency-accounting), rather than this repository's Apache License 2.0.*
+*Scope note: The commercial Excel Workbook Package (including the main `.xlsx` workbook and the companion Sample Data Pack) distributed via Theseus Workshop is provided under the commercial access and usage terms specified on its [product page](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting), rather than this repository's Apache License 2.0.*
 
 ---
 

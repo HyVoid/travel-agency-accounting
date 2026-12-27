@@ -6,7 +6,8 @@
 import { getInitialData } from '../data/initialData';
 import { AppState } from '../types';
 
-const STORAGE_KEY = 'theseus_vacations_workshop_data_v2_fy2027';
+// Bump sample data version when demo identities change so old examples are not shown.
+const STORAGE_KEY = 'theseus_vacations_workshop_data_v3_fy2027';
 
 export function loadStateFromStorage(): AppState {
   const initial = getInitialData();

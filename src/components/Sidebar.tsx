@@ -131,7 +131,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 </span>
               </div>
               <div className="text-[10px] text-[#888888] tracking-wider uppercase -mt-0.5 truncate">
-                B2B Travel Finance & Order Profit Management
+                Demo Operator: Theseus Vacations Workshop
               </div>
             </div>
           </div>
@@ -251,7 +251,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 onClose();
                 onResetData();
               }}
-              title="Reset to Initial Balkan Sample Dataset"
+              title="Reset to Initial Sample Dataset"
               className="px-2.5 py-1.5 rounded-md bg-white border border-[#E8E8E6] text-[11px] font-medium text-[#888888] hover:text-[#D32F2F] hover:bg-[#F5F5F2] transition-colors flex items-center justify-center gap-1 shadow-2xs cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />

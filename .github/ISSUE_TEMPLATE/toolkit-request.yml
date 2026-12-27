@@ -1,13 +1,13 @@
-name: 💡 Early-Access Feedback & Feature / Toolkit Request
-description: Help shape the upcoming $59 full SMB edition! Share usability friction, request a travel agency feature, or suggest a brand-new Excel toolkit.
+name: 💡 Product Feedback & Feature / Toolkit Request
+description: Share feedback on the current workbook or browser demo, request a travel-agency workflow improvement, or suggest a new Excel toolkit.
 title: "[Feedback]: "
-labels: ["early-access-feedback", "enhancement"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        ### 👋 Thanks for Testing Early-Access v1.0!
-        We are continuously updating this workbook to build a **simple, cost-friendly Excel alternative** for small and medium travel agencies (planned **$59 one-time** full edition—so you never have to pay for bloated ERP software). Your real-world feedback directly decides what we build next!
+        ### 👋 Thanks for Using Theseus Workshop!
+        We maintain this workbook as a **practical, one-time-purchase Excel alternative** for small and medium travel agencies. Your workflow feedback helps us improve usability, documentation, and future updates.
 
         *(Privacy note: Please do not share real client names, supplier invoices, or confidential financial files.)*
 
@@ -17,7 +17,7 @@ body:
       label: What kind of feedback or request is this?
       options:
         - Usability / Onboarding feedback (something felt confusing or clunky in v1.0)
-        - Feature request for the planned $59 full Travel Agency SMB edition
+        - Feature request for a future update to the Travel Agency Accounting workbook
         - Improvement to an existing dashboard, formula, or report
         - Request a brand-new Excel toolkit for another travel workflow (e.g., Itinerary Quoting, Guide Payroll, MICE Budgeting)
         - Request a brand-new Excel toolkit for another small-business scenario
@@ -60,7 +60,7 @@ body:
       options:
         - Nice to have someday
         - Would save me hours every month
-        - Must-have — this would make the planned $59 full SMB edition a no-brainer for us
+        - Must-have — this would make a future workbook update materially more useful for our agency
         - Urgent — I'd gladly buy a dedicated plug-and-play Excel toolkit for this workflow
     validations:
       required: false

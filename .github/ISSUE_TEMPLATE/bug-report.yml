@@ -1,7 +1,7 @@
-name: "🐛 Bug Report (Early-Access Formula or Layout Issue)"
-description: "Report a reproducible formula error, calculation mismatch, or display issue in Early-Access v1.0 of the B2B Travel Agency Accounting & Tour Operator Profit Calculator or the browser calculator, so we can fix it in the next update."
+name: "🐛 Bug Report (Workbook or Browser Demo)"
+description: "Report a reproducible formula error, calculation mismatch, or display issue in the B2B Travel Agency Accounting workbook or browser demo, so we can investigate it for a future update."
 title: "[Bug]: "
-labels: ["bug", "early-access-feedback", "triage"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
@@ -21,7 +21,7 @@ body:
         - "Microsoft 365 (Mac)"
         - "Microsoft Excel 2021 / 2024 Desktop"
         - "Microsoft Excel for the Web"
-        - "Free Browser Calculator (GitHub Pages)"
+        - "Browser Demo (GitHub Pages)"
         - "Google Sheets / Apple Numbers / Excel 2019 or older (Unsupported for .xlsx)"
         - "Other / not sure"
     validations:

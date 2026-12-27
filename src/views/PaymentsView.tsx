@@ -45,7 +45,7 @@ export const PaymentsView: React.FC<PaymentsViewProps> = ({
     paymentDate: new Date().toISOString().split('T')[0],
     type: 'Customer Receipt',
     docId: invoices[0]?.id || '',
-    method: 'UniCredit EUR',
+    method: 'Bank Transfer — EUR',
     currency: 'EUR',
     originalAmount: 5000,
     lockedFxRate: null,
@@ -89,7 +89,7 @@ export const PaymentsView: React.FC<PaymentsViewProps> = ({
       paymentDate: new Date().toISOString().split('T')[0],
       type: 'Customer Receipt',
       docId: invoices[0]?.id || '',
-      method: 'UniCredit EUR',
+      method: 'Bank Transfer — EUR',
       currency: 'EUR',
       originalAmount: 5000,
       lockedFxRate: null,
@@ -327,7 +327,7 @@ export const PaymentsView: React.FC<PaymentsViewProps> = ({
                 onChange={(e) =>
                   setNewPayment({ ...newPayment, method: e.target.value })
                 }
-                placeholder="e.g. UniCredit EUR, Raiffeisen BAM"
+                placeholder="e.g. Bank Transfer — EUR, Bank Transfer — BAM"
                 className="w-full p-2 rounded border border-[#E8E8E6] input-editable"
               />
             </div>
