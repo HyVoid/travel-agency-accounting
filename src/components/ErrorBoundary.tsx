@@ -26,7 +26,7 @@ export class ErrorBoundary extends Component<Props, State> {
 
   private handleReset = () => {
     try {
-      localStorage.removeItem('theseus_vacations_workshop_data_v2_fy2027');
+      localStorage.removeItem('theseus_vacations_workshop_data_v3_fy2027');
     } catch {
       // ignore
     }
@@ -46,7 +46,7 @@ export class ErrorBoundary extends Component<Props, State> {
                 Application Encountered an Error
               </h1>
               <p className="text-xs text-[#888888] mt-1.5 leading-relaxed">
-                A runtime exception occurred while loading financial data. You can inspect the diagnostic message below or reset the browser cache to return to the default Balkan operations dataset.
+                A runtime exception occurred while loading financial data. You can inspect the diagnostic message below or reset the browser cache to return to the default Theseus Vacations Workshop sample dataset.
               </p>
             </div>
 
