@@ -9,9 +9,9 @@ Instead of relying on fragile ad-hoc spreadsheets or recurring `$300–$500/mont
 
 > **Demonstration data:** Theseus Vacations Workshop is a fictional sample operator that appears only in the Sample Data Pack. All customer, supplier, bank-channel, and sales-representative names in the pack and browser demo are fictional placeholders; any resemblance to actual businesses or people is coincidental. Real place names are used only to make itinerary examples concrete.
 >
-> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/travel-agency-accounting/) — Explore a representative tour costing, partial B2B deposit, and cash-gap scenario in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full multi-booking ledger, year-aligned ranking engine, automatic cross-currency conversion, FX locking, Data Health Check, or Sample Data Pack included in the Excel package.
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/travel-agency-accounting/). Explore a representative tour costing, partial B2B deposit, and cash-gap scenario in your browser. This browser experience demonstrates the problem-solving process; it does **not** include the full multi-booking ledger, year-aligned ranking engine, automatic cross-currency conversion, FX locking, Data Health Check, or Sample Data Pack included in the Excel package.
 >
-> **Use the Excel workbench:** [Get the Excel Workbook Package (.xlsx) on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting) — Obtain the complete 8-sheet offline Excel workbook plus the companion paste-ready Sample Data Pack and validation testing workbook.
+> **Use the Excel workbench:** [Get the Excel Workbook Package (.xlsx) on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting). Obtain the complete 8-sheet offline Excel workbook plus the companion paste-ready Sample Data Pack and validation testing workbook.
 
 ---
 
@@ -489,12 +489,13 @@ This product is maintained and improved through practical use and operator feedb
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [B2B Travel Agency Accounting Excel Template on Theseus Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook:** [View Travel Agency & DMC Tour Profitability and Cash Control Workbook in the Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -516,14 +517,19 @@ The documentation and repository assets hosted in this GitHub repository are lic
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Travel Agency & DMC Tour Profitability and Cash Control Workbook in the Workshop](https://theseusworkshop.com/l/qihgnj?utm_source=github&utm_medium=GitHub%20README&utm_campaign=product_purchase&utm_content=travel-agency-accounting) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your tour profitability and cash flow planning clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
